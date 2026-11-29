@@ -9,6 +9,19 @@
     "geom:bbox":"-60.05325,-22.47246,-60.05325,-22.47246",
     "geom:latitude":-22.47246,
     "geom:longitude":-60.05325,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"1602",
+    "gn:asciiname":"Villa Choferes del Chaco Sub-urbano",
+    "gn:country_code":"PY",
+    "gn:dem":123,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":13645361,
+    "gn:latitude":-22.47246,
+    "gn:longitude":-60.05325,
+    "gn:modification_date":"2026-05-22",
+    "gn:name":"Villa Choferes del Chaco Sub-urbano",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171777 (Mariscal Estigarribia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13645361: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13645361"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056378,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Villa Choferes del Chaco Sub-urbano",
     "wof:parent_id":421171777,
     "wof:placetype":"locality",

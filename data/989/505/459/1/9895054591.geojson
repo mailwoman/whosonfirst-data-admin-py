@@ -9,6 +9,19 @@
     "geom:bbox":"-56.15717,-24.14925,-56.15717,-24.14925",
     "geom:latitude":-24.14925,
     "geom:longitude":-56.15717,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1403",
+    "gn:asciiname":"Establecimiento Manuel Alfonso",
+    "gn:country_code":"PY",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11718549,
+    "gn:latitude":-24.14925,
+    "gn:longitude":-56.15717,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Establecimiento Manuel Alfonso",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692453 (Curuguaty), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11718549: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11718549"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054591,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Establecimiento Manuel Alfonso",
     "wof:parent_id":1108692453,
     "wof:placetype":"locality",

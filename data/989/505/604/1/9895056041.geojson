@@ -9,6 +9,19 @@
     "geom:bbox":"-54.67917,-26.17009,-54.67917,-26.17009",
     "geom:latitude":-26.17009,
     "geom:longitude":-54.67917,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1008",
+    "gn:asciiname":"Colonia Abati Tygue",
+    "gn:country_code":"PY",
+    "gn:dem":204,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11768290,
+    "gn:latitude":-26.17009,
+    "gn:longitude":-54.67917,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Colonia Abat\u00ed Tygu\u00e9",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692557 (\u00d1acunday), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11768290: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11768290"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056041,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Colonia Abat\u00ed Tygu\u00e9",
     "wof:parent_id":1108692557,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-56.96496,-26.88046,-56.96496,-26.88046",
     "geom:latitude":-26.88046,
     "geom:longitude":-56.96496,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0803",
+    "gn:asciiname":"Compania Taguity",
+    "gn:country_code":"PY",
+    "gn:dem":159,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11712824,
+    "gn:latitude":-26.88046,
+    "gn:longitude":-56.96496,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Taguity",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421170017 (San Ignacio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11712824: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11712824"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054200,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Taguity",
     "wof:parent_id":421170017,
     "wof:placetype":"locality",

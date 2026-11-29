@@ -9,6 +9,19 @@
     "geom:bbox":"-55.0747,-26.67298,-55.0747,-26.67298",
     "geom:latitude":-26.67298,
     "geom:longitude":-55.0747,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0727",
+    "gn:asciiname":"Kilometro Dieciseis",
+    "gn:country_code":"PY",
+    "gn:dem":243,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11761899,
+    "gn:latitude":-26.67298,
+    "gn:longitude":-55.0747,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Kil\u00f3metro Diecis\u00e9is",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692685 (Yatytay), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11761899: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11761899"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055503,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Kil\u00f3metro Diecis\u00e9is",
     "wof:parent_id":1108692685,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-56.00786,-27.23293,-56.00786,-27.23293",
     "geom:latitude":-27.23293,
     "geom:longitude":-56.00786,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0728",
+    "gn:asciiname":"San Luis",
+    "gn:country_code":"PY",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11683449,
+    "gn:latitude":-27.23293,
+    "gn:longitude":-56.00786,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"San Luis",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692687 (San Juan Del Parana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11683449: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11683449"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053967,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"San Luis",
     "wof:parent_id":1108692687,
     "wof:placetype":"locality",

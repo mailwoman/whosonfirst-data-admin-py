@@ -9,6 +9,19 @@
     "geom:bbox":"-55.64208,-25.27725,-55.64208,-25.27725",
     "geom:latitude":-25.27725,
     "geom:longitude":-55.64208,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0512",
+    "gn:asciiname":"Bergthal Campo Siete",
+    "gn:country_code":"PY",
+    "gn:dem":243,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11767613,
+    "gn:latitude":-25.27725,
+    "gn:longitude":-55.64208,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Bergthal Campo Siete",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692645 (J Eulogio Estigarribia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11767613: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11767613"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056002,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Bergthal Campo Siete",
     "wof:parent_id":1108692645,
     "wof:placetype":"locality",

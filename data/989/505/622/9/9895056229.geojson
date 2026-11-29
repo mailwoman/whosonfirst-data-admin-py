@@ -9,6 +9,19 @@
     "geom:bbox":"-56.11478,-25.75662,-56.11478,-25.75662",
     "geom:latitude":-25.75662,
     "geom:longitude":-56.11478,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"0407",
+    "gn:asciiname":"Bola Cua",
+    "gn:country_code":"PY",
+    "gn:dem":216,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11773073,
+    "gn:latitude":-25.75662,
+    "gn:longitude":-56.11478,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Bola Cu\u00e1",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692539 (Colonia Independencia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11773073: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11773073"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056229,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Bola Cu\u00e1",
     "wof:parent_id":1108692539,
     "wof:placetype":"locality",

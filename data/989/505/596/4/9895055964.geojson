@@ -9,6 +9,19 @@
     "geom:bbox":"-60.28887,-23.34123,-60.28887,-23.34123",
     "geom:latitude":-23.34123,
     "geom:longitude":-60.28887,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"1602",
+    "gn:asciiname":"Estancia San Lucas",
+    "gn:country_code":"PY",
+    "gn:dem":140,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11767449,
+    "gn:latitude":-23.34123,
+    "gn:longitude":-60.28887,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estancia San Lucas",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171777 (Mariscal Estigarribia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11767449: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11767449"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055964,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia San Lucas",
     "wof:parent_id":421171777,
     "wof:placetype":"locality",

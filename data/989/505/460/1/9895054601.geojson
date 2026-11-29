@@ -9,6 +9,19 @@
     "geom:bbox":"-57.78927,-25.9686,-57.78927,-25.9686",
     "geom:latitude":-25.9686,
     "geom:longitude":-57.78927,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"1215",
+    "gn:asciiname":"Estancia San Miguel",
+    "gn:country_code":"PY",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11718594,
+    "gn:latitude":-25.9686,
+    "gn:longitude":-57.78927,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estancia San Miguel",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692791 (Villa Oliva), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11718594: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11718594"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054601,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia San Miguel",
     "wof:parent_id":1108692791,
     "wof:placetype":"locality",

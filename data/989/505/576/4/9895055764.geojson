@@ -9,6 +9,19 @@
     "geom:bbox":"-57.11121,-24.12164,-57.11121,-24.12164",
     "geom:latitude":-24.12164,
     "geom:longitude":-57.11121,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0201",
+    "gn:asciiname":"Compania Angelita",
+    "gn:country_code":"PY",
+    "gn:dem":72,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11764574,
+    "gn:latitude":-24.12164,
+    "gn:longitude":-57.11121,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Angelita",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692761 (San Pedro Del Ykuamandiyu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11764574: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11764574"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055764,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Angelita",
     "wof:parent_id":1108692761,
     "wof:placetype":"locality",

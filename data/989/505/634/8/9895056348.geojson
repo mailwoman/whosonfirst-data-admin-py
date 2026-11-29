@@ -9,6 +9,18 @@
     "geom:bbox":"-56.47505,-25.48532,-56.47505,-25.48532",
     "geom:latitude":-25.48532,
     "geom:longitude":-56.47505,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Potrero Kue",
+    "gn:country_code":"PY",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12169819,
+    "gn:latitude":-25.48532,
+    "gn:longitude":-56.47505,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Potrero Ku\u00e9",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421184207 (Coronel Oviedo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12169819: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12169819"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056348,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Potrero Ku\u00e9",
     "wof:parent_id":421184207,
     "wof:placetype":"locality",

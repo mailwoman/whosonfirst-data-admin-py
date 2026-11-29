@@ -9,6 +9,19 @@
     "geom:bbox":"-56.42625,-24.09091,-56.42625,-24.09091",
     "geom:latitude":-24.09091,
     "geom:longitude":-56.42625,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0214",
+    "gn:asciiname":"Establecimiento Ganadero Sanchez",
+    "gn:country_code":"PY",
+    "gn:dem":97,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11744594,
+    "gn:latitude":-24.09091,
+    "gn:longitude":-56.42625,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Establecimiento Ganadero Sanchez",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692485 (General Resquin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11744594: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11744594"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055433,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Establecimiento Ganadero Sanchez",
     "wof:parent_id":1108692485,
     "wof:placetype":"locality",

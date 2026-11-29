@@ -9,6 +9,19 @@
     "geom:bbox":"-55.985,-25.29836,-55.985,-25.29836",
     "geom:latitude":-25.29836,
     "geom:longitude":-55.985,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0502",
+    "gn:asciiname":"Laguna Pyta",
+    "gn:country_code":"PY",
+    "gn:dem":302,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11767767,
+    "gn:latitude":-25.29836,
+    "gn:longitude":-55.985,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Laguna Pyt\u00e1",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421183417 (Caaguazu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11767767: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11767767"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056014,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Laguna Pyt\u00e1",
     "wof:parent_id":421183417,
     "wof:placetype":"locality",

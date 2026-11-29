@@ -9,6 +9,19 @@
     "geom:bbox":"-56.72573,-26.0519,-56.72573,-26.0519",
     "geom:latitude":-26.0519,
     "geom:longitude":-56.72573,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"0908",
+    "gn:asciiname":"Isla Naranja",
+    "gn:country_code":"PY",
+    "gn:dem":144,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11773315,
+    "gn:latitude":-26.0519,
+    "gn:longitude":-56.72573,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Isla Naranja",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692717 (Mbuyapey), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11773315: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11773315"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056241,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Isla Naranja",
     "wof:parent_id":1108692717,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-55.43572,-26.9428,-55.43572,-26.9428",
     "geom:latitude":-26.9428,
     "geom:longitude":-55.43572,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0729",
+    "gn:asciiname":"Colonia Pirapo",
+    "gn:country_code":"PY",
+    "gn:dem":140,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11743952,
+    "gn:latitude":-26.9428,
+    "gn:longitude":-55.43572,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Colonia Pirap\u00f3",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692689 (Pirapo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11743952: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11743952"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055393,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Colonia Pirap\u00f3",
     "wof:parent_id":1108692689,
     "wof:placetype":"locality",

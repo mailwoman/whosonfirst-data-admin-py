@@ -9,6 +9,19 @@
     "geom:bbox":"-55.9263,-25.46208,-55.9263,-25.46208",
     "geom:latitude":-25.46208,
     "geom:longitude":-55.9263,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0502",
+    "gn:asciiname":"Capitan Kue",
+    "gn:country_code":"PY",
+    "gn:dem":307,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11769452,
+    "gn:latitude":-25.46208,
+    "gn:longitude":-55.9263,
+    "gn:modification_date":"2020-07-13",
+    "gn:name":"Capit\u00e1n Ku\u00e9",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421183417 (Caaguazu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11769452: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11769452"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056059,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Capit\u00e1n Ku\u00e9",
     "wof:parent_id":421183417,
     "wof:placetype":"locality",

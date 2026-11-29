@@ -9,6 +9,19 @@
     "geom:bbox":"-55.38159,-25.5538,-55.38159,-25.5538",
     "geom:latitude":-25.5538,
     "geom:longitude":-55.38159,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1007",
+    "gn:asciiname":"Mbaracau",
+    "gn:country_code":"PY",
+    "gn:dem":230,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11770079,
+    "gn:latitude":-25.5538,
+    "gn:longitude":-55.38159,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Mbaracau",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692555 (Juan E. O\u00b4leary), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11770079: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11770079"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056098,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Mbaracau",
     "wof:parent_id":1108692555,
     "wof:placetype":"locality",

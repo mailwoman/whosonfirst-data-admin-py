@@ -9,6 +9,19 @@
     "geom:bbox":"-55.11605,-25.05348,-55.11605,-25.05348",
     "geom:latitude":-25.05348,
     "geom:longitude":-55.11605,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1006",
+    "gn:asciiname":"Loma Juanita",
+    "gn:country_code":"PY",
+    "gn:dem":266,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11739596,
+    "gn:latitude":-25.05348,
+    "gn:longitude":-55.11605,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Loma Juanita",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692553 (Itakyry), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11739596: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11739596"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055237,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Loma Juanita",
     "wof:parent_id":1108692553,
     "wof:placetype":"locality",

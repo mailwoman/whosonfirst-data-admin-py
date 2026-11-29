@@ -9,6 +9,19 @@
     "geom:bbox":"-55.97,-26.27885,-55.97,-26.27885",
     "geom:latitude":-26.27885,
     "geom:longitude":-55.97,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"0607",
+    "gn:asciiname":"Potrero Nu Pyahu",
+    "gn:country_code":"PY",
+    "gn:dem":154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3437462,
+    "gn:latitude":-26.27885,
+    "gn:longitude":-55.97,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Potrero \u00d1\u00fa Pyah\u00fa",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692851 (San Juan Nepomuceno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3437462: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3437462"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053809,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Potrero \u00d1\u00fa Pyah\u00fa",
     "wof:parent_id":1108692851,
     "wof:placetype":"locality",

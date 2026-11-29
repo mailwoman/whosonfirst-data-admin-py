@@ -9,6 +9,19 @@
     "geom:bbox":"-56.65944,-24.05656,-56.65944,-24.05656",
     "geom:latitude":-24.05656,
     "geom:longitude":-56.65944,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0206",
+    "gn:asciiname":"Potrero Overita",
+    "gn:country_code":"PY",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11762267,
+    "gn:latitude":-24.05656,
+    "gn:longitude":-56.65944,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Potrero Overita",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692773 (Lima), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11762267: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11762267"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055583,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Potrero Overita",
     "wof:parent_id":1108692773,
     "wof:placetype":"locality",

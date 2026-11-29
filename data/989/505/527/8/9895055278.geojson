@@ -9,6 +9,19 @@
     "geom:bbox":"-55.69038,-27.17795,-55.69038,-27.17795",
     "geom:latitude":-27.17795,
     "geom:longitude":-55.69038,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0722",
+    "gn:asciiname":"Paso Guembe",
+    "gn:country_code":"PY",
+    "gn:dem":148,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11743160,
+    "gn:latitude":-27.17795,
+    "gn:longitude":-55.69038,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Paso Guemb\u00e9",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171369 (Trinidad), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11743160: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11743160"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055278,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Paso Guemb\u00e9",
     "wof:parent_id":421171369,
     "wof:placetype":"locality",

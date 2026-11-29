@@ -9,6 +9,19 @@
     "geom:bbox":"-56.46992,-23.64092,-56.46992,-23.64092",
     "geom:latitude":-23.64092,
     "geom:longitude":-56.46992,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0207",
+    "gn:asciiname":"Waldhein Tres y Medio",
+    "gn:country_code":"PY",
+    "gn:dem":203,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11763184,
+    "gn:latitude":-23.64092,
+    "gn:longitude":-56.46992,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Waldhein Tres y Medio",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692775 (Nueva Germania), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11763184: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11763184"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055691,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Waldhein Tres y Medio",
     "wof:parent_id":1108692775,
     "wof:placetype":"locality",

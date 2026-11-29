@@ -9,6 +9,19 @@
     "geom:bbox":"-57.23765,-25.53578,-57.23765,-25.53578",
     "geom:latitude":-25.53578,
     "geom:longitude":-57.23765,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"0915",
+    "gn:asciiname":"Pororo",
+    "gn:country_code":"PY",
+    "gn:dem":178,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11719803,
+    "gn:latitude":-25.53578,
+    "gn:longitude":-57.23765,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Poror\u00f3",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692731 (Yaguaron), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11719803: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11719803"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054713,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Poror\u00f3",
     "wof:parent_id":1108692731,
     "wof:placetype":"locality",

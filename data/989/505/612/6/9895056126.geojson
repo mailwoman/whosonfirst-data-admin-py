@@ -9,6 +9,19 @@
     "geom:bbox":"-56.05473,-25.35517,-56.05473,-25.35517",
     "geom:latitude":-25.35517,
     "geom:longitude":-56.05473,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0502",
+    "gn:asciiname":"Veinticuatro de Mayo",
+    "gn:country_code":"PY",
+    "gn:dem":311,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11770372,
+    "gn:latitude":-25.35517,
+    "gn:longitude":-56.05473,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Veinticuatro de Mayo",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421183417 (Caaguazu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11770372: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11770372"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056126,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Veinticuatro de Mayo",
     "wof:parent_id":421183417,
     "wof:placetype":"locality",

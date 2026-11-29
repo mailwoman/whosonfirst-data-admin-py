@@ -9,6 +9,18 @@
     "geom:bbox":"-55.05815,-26.11173,-55.05815,-26.11173",
     "geom:latitude":-26.11173,
     "geom:longitude":-55.05815,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Iruna",
+    "gn:country_code":"PY",
+    "gn:dem":284,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12174004,
+    "gn:latitude":-26.11173,
+    "gn:longitude":-55.05815,
+    "gn:modification_date":"2020-07-13",
+    "gn:name":"Iru\u00f1a",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692577 (Iru\u00f1a), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12174004: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12174004"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056362,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Iru\u00f1a",
     "wof:parent_id":1108692577,
     "wof:placetype":"locality",

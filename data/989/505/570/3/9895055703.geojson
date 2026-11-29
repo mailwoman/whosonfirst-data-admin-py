@@ -9,6 +9,19 @@
     "geom:bbox":"-56.40991,-23.72625,-56.40991,-23.72625",
     "geom:latitude":-23.72625,
     "geom:longitude":-56.40991,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0218",
+    "gn:asciiname":"Nuahi",
+    "gn:country_code":"PY",
+    "gn:dem":156,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11763291,
+    "gn:latitude":-23.72625,
+    "gn:longitude":-56.40991,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"\u00d1uahi",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692493 (Santa Rosa Del Aguaray), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11763291: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11763291"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055703,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"\u00d1uahi",
     "wof:parent_id":1108692493,
     "wof:placetype":"locality",

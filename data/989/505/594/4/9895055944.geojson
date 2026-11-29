@@ -9,6 +9,19 @@
     "geom:bbox":"-60.28552,-23.6417,-60.28552,-23.6417",
     "geom:latitude":-23.6417,
     "geom:longitude":-60.28552,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1507",
+    "gn:asciiname":"Estancia Josefina",
+    "gn:country_code":"PY",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11767384,
+    "gn:latitude":-23.6417,
+    "gn:longitude":-60.28552,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estancia Josefina",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692815 (Tte 1ro Manuel Irala Fernandez), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11767384: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11767384"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055944,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia Josefina",
     "wof:parent_id":1108692815,
     "wof:placetype":"locality",

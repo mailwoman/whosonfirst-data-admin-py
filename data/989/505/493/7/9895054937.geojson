@@ -9,6 +9,19 @@
     "geom:bbox":"-56.92509,-25.44862,-56.92509,-25.44862",
     "geom:latitude":-25.44862,
     "geom:longitude":-56.92509,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0307",
+    "gn:asciiname":"Compania Cabanas Cue",
+    "gn:country_code":"PY",
+    "gn:dem":194,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11731541,
+    "gn:latitude":-25.44862,
+    "gn:longitude":-56.92509,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Caba\u00f1as Cu\u00e9",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692507 (Eusebio Ayala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11731541: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11731541"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054937,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Caba\u00f1as Cu\u00e9",
     "wof:parent_id":1108692507,
     "wof:placetype":"locality",

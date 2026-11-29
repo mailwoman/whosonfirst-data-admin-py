@@ -9,6 +9,19 @@
     "geom:bbox":"-56.09194,-24.77392,-56.09194,-24.77392",
     "geom:latitude":-24.77392,
     "geom:longitude":-56.09194,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0217",
+    "gn:asciiname":"Pindo",
+    "gn:country_code":"PY",
+    "gn:dem":242,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11739558,
+    "gn:latitude":-24.77392,
+    "gn:longitude":-56.09194,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Pind\u00f3",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692491 (Capiibary), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11739558: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11739558"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055214,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Pind\u00f3",
     "wof:parent_id":1108692491,
     "wof:placetype":"locality",

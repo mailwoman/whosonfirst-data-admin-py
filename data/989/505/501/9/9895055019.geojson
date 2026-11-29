@@ -9,6 +9,19 @@
     "geom:bbox":"-57.22066,-25.37021,-57.22066,-25.37021",
     "geom:latitude":-25.37021,
     "geom:longitude":-57.22066,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"1117",
+    "gn:asciiname":"Hugua Hu",
+    "gn:country_code":"PY",
+    "gn:dem":132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11731668,
+    "gn:latitude":-25.37021,
+    "gn:longitude":-57.22066,
+    "gn:modification_date":"2020-07-13",
+    "gn:name":"Hugua Hu",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421170009 (Ypacarai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11731668: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11731668"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055019,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Hugua Hu",
     "wof:parent_id":421170009,
     "wof:placetype":"locality",

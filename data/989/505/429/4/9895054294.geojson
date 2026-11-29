@@ -9,6 +9,19 @@
     "geom:bbox":"-57.38486,-27.38413,-57.38486,-27.38413",
     "geom:latitude":-27.38413,
     "geom:longitude":-57.38486,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"1203",
+    "gn:asciiname":"Campo Pindoty",
+    "gn:country_code":"PY",
+    "gn:dem":57,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11713138,
+    "gn:latitude":-27.38413,
+    "gn:longitude":-57.38486,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Campo Pindoty",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692871 (Cerrito), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11713138: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11713138"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054294,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Campo Pindoty",
     "wof:parent_id":1108692871,
     "wof:placetype":"locality",

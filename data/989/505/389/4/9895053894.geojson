@@ -9,7 +9,21 @@
     "geom:bbox":"-54.8551,-24.5076,-54.8551,-24.5076",
     "geom:latitude":-24.5076,
     "geom:longitude":-54.8551,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1410",
+    "gn:asciiname":"Nueva Esperanza",
+    "gn:country_code":"PY",
+    "gn:dem":370,
+    "gn:elevation":368,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11205611,
+    "gn:latitude":-24.5076,
+    "gn:longitude":-54.8551,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Nueva Esperanza",
     "gn:population":12717,
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692469 (Nueva Esperanza), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11205611: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11205611"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +75,7 @@
         }
     ],
     "wof:id":9895053894,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Nueva Esperanza",
     "wof:parent_id":1108692469,
     "wof:placetype":"locality",

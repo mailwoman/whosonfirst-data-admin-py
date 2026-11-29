@@ -9,6 +9,19 @@
     "geom:bbox":"-55.74759,-24.10975,-55.74759,-24.10975",
     "geom:latitude":-24.10975,
     "geom:longitude":-55.74759,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1403",
+    "gn:asciiname":"Rotela",
+    "gn:country_code":"PY",
+    "gn:dem":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11711436,
+    "gn:latitude":-24.10975,
+    "gn:longitude":-55.74759,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Rotela",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692453 (Curuguaty), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11711436: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11711436"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054083,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Rotela",
     "wof:parent_id":1108692453,
     "wof:placetype":"locality",

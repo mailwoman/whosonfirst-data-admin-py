@@ -9,6 +9,19 @@
     "geom:bbox":"-58.15857,-26.66108,-58.15857,-26.66108",
     "geom:latitude":-26.66108,
     "geom:longitude":-58.15857,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"1213",
+    "gn:asciiname":"Estancia Santa Rita",
+    "gn:country_code":"PY",
+    "gn:dem":59,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11715257,
+    "gn:latitude":-26.66108,
+    "gn:longitude":-58.15857,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estancia Santa Rita",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692787 (Tacuaras), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11715257: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11715257"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054439,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia Santa Rita",
     "wof:parent_id":1108692787,
     "wof:placetype":"locality",

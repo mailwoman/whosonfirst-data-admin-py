@@ -9,6 +9,19 @@
     "geom:bbox":"-56.48981,-25.7806,-56.48981,-25.7806",
     "geom:latitude":-25.7806,
     "geom:longitude":-56.48981,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"0401",
+    "gn:asciiname":"Caroveni Nuevo",
+    "gn:country_code":"PY",
+    "gn:dem":190,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11772465,
+    "gn:latitude":-25.7806,
+    "gn:longitude":-56.48981,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Caroveni Nuevo",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421173301 (Villarrica), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11772465: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11772465"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056190,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Caroveni Nuevo",
     "wof:parent_id":421173301,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"-57.64049,-26.78892,-57.64049,-26.78892",
     "geom:latitude":-26.78892,
     "geom:longitude":-57.64049,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Estancia Galli",
+    "gn:country_code":"PY",
+    "gn:dem":67,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11714856,
+    "gn:latitude":-26.78892,
+    "gn:longitude":-57.64049,
+    "gn:modification_date":"2017-10-06",
+    "gn:name":"Estancia Galli",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692785 (San Juan Bautista De \u00d1eembucu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11714856: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11714856"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895054406,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia Galli",
     "wof:parent_id":1108692785,
     "wof:placetype":"locality",

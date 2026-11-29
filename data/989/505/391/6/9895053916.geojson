@@ -9,6 +9,19 @@
     "geom:bbox":"-54.52645,-24.05128,-54.52645,-24.05128",
     "geom:latitude":-24.05128,
     "geom:longitude":-54.52645,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1401",
+    "gn:asciiname":"Estancia San Luis",
+    "gn:country_code":"PY",
+    "gn:dem":305,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11674296,
+    "gn:latitude":-24.05128,
+    "gn:longitude":-54.52645,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estancia San Luis",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692449 (Saltos Del Guaira), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11674296: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11674296"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053916,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia San Luis",
     "wof:parent_id":1108692449,
     "wof:placetype":"locality",

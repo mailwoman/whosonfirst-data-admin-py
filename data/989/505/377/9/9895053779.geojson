@@ -9,6 +9,19 @@
     "geom:bbox":"-56.22549,-26.55469,-56.22549,-26.55469",
     "geom:latitude":-26.55469,
     "geom:longitude":-56.22549,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"0610",
+    "gn:asciiname":"Yarati-i",
+    "gn:country_code":"PY",
+    "gn:dem":122,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3436664,
+    "gn:latitude":-26.55469,
+    "gn:longitude":-56.22549,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Yarati-i",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421195025 (Yuty), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3436664: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3436664"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053779,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Yarati-i",
     "wof:parent_id":421195025,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"-56.47891,-23.88496,-56.47891,-23.88496",
     "geom:latitude":-23.88496,
     "geom:longitude":-56.47891,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0206",
+    "gn:asciiname":"Lima",
+    "gn:country_code":"PY",
+    "gn:dem":136,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3437846,
+    "gn:latitude":-23.88496,
+    "gn:longitude":-56.47891,
+    "gn:modification_date":"2020-06-10",
+    "gn:name":"Lima",
     "gn:population":10367,
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692773 (Lima), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3437846: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3437846"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895053827,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Lima",
     "wof:parent_id":1108692773,
     "wof:placetype":"locality",

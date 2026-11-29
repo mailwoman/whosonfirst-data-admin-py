@@ -9,6 +9,19 @@
     "geom:bbox":"-57.20332,-24.31056,-57.20332,-24.31056",
     "geom:latitude":-24.31056,
     "geom:longitude":-57.20332,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1504",
+    "gn:asciiname":"Retiro Catalina",
+    "gn:country_code":"PY",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11764728,
+    "gn:latitude":-24.31056,
+    "gn:longitude":-57.20332,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Retiro Catalina",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171367 (Villa Hayes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11764728: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11764728"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055781,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Retiro Catalina",
     "wof:parent_id":421171367,
     "wof:placetype":"locality",

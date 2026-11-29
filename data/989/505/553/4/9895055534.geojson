@@ -9,6 +9,19 @@
     "geom:bbox":"-56.07007,-26.71309,-56.07007,-26.71309",
     "geom:latitude":-26.71309,
     "geom:longitude":-56.07007,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0720",
+    "gn:asciiname":"Compania Yabebyry",
+    "gn:country_code":"PY",
+    "gn:dem":123,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11762044,
+    "gn:latitude":-26.71309,
+    "gn:longitude":-56.07007,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Yabebyry",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692673 (San Pedro Del Parana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11762044: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11762044"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055534,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Yabebyry",
     "wof:parent_id":1108692673,
     "wof:placetype":"locality",

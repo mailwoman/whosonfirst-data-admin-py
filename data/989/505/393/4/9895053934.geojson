@@ -9,6 +9,19 @@
     "geom:bbox":"-54.64633,-25.44897,-54.64633,-25.44897",
     "geom:latitude":-25.44897,
     "geom:longitude":-54.64633,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1001",
+    "gn:asciiname":"Quinta San Jorge",
+    "gn:country_code":"PY",
+    "gn:dem":213,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11677149,
+    "gn:latitude":-25.44897,
+    "gn:longitude":-54.64633,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Quinta San Jorge",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421169437 (Ciudad Del Este), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11677149: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11677149"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053934,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Quinta San Jorge",
     "wof:parent_id":421169437,
     "wof:placetype":"locality",

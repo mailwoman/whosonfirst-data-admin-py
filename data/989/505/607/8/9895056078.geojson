@@ -9,6 +9,19 @@
     "geom:bbox":"-55.47403,-25.3669,-55.47403,-25.3669",
     "geom:latitude":-25.3669,
     "geom:longitude":-55.47403,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0515",
+    "gn:asciiname":"Zapallo",
+    "gn:country_code":"PY",
+    "gn:dem":242,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11769644,
+    "gn:latitude":-25.3669,
+    "gn:longitude":-55.47403,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Zapallo",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692651 (Jose Domingo Ocampos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11769644: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11769644"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056078,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Zapallo",
     "wof:parent_id":1108692651,
     "wof:placetype":"locality",

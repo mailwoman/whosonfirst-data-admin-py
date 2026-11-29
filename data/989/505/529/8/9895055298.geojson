@@ -9,6 +9,19 @@
     "geom:bbox":"-55.67487,-27.34659,-55.67487,-27.34659",
     "geom:latitude":-27.34659,
     "geom:longitude":-55.67487,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0706",
+    "gn:asciiname":"Colonia Federico Chavez",
+    "gn:country_code":"PY",
+    "gn:dem":152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11743191,
+    "gn:latitude":-27.34659,
+    "gn:longitude":-55.67487,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Colonia Federico Ch\u00e1vez",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692809 (Nueva Alborada), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11743191: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11743191"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055298,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Colonia Federico Ch\u00e1vez",
     "wof:parent_id":1108692809,
     "wof:placetype":"locality",

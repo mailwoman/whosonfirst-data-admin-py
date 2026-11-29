@@ -9,6 +9,19 @@
     "geom:bbox":"-56.69001,-25.91213,-56.69001,-25.91213",
     "geom:latitude":-25.91213,
     "geom:longitude":-56.69001,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"0914",
+    "gn:asciiname":"Cerrito",
+    "gn:country_code":"PY",
+    "gn:dem":139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11772437,
+    "gn:latitude":-25.91213,
+    "gn:longitude":-56.69001,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Cerrito",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692727 (Tebicuary-mi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11772437: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11772437"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056172,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Cerrito",
     "wof:parent_id":1108692727,
     "wof:placetype":"locality",

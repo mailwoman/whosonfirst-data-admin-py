@@ -9,6 +9,19 @@
     "geom:bbox":"-60.94121,-23.65297,-60.94121,-23.65297",
     "geom:latitude":-23.65297,
     "geom:longitude":-60.94121,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"1602",
+    "gn:asciiname":"Establecimiento Bazan",
+    "gn:country_code":"PY",
+    "gn:dem":157,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11767392,
+    "gn:latitude":-23.65297,
+    "gn:longitude":-60.94121,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Establecimiento Baz\u00e1n",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171777 (Mariscal Estigarribia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11767392: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11767392"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055951,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Establecimiento Baz\u00e1n",
     "wof:parent_id":421171777,
     "wof:placetype":"locality",

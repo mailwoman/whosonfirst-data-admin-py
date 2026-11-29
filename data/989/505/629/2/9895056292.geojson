@@ -9,6 +9,18 @@
     "geom:bbox":"-56.40868,-26.09775,-56.40868,-26.09775",
     "geom:latitude":-26.09775,
     "geom:longitude":-56.40868,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Costa Alegre",
+    "gn:country_code":"PY",
+    "gn:dem":121,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11773701,
+    "gn:latitude":-26.09775,
+    "gn:longitude":-56.40868,
+    "gn:modification_date":"2017-11-10",
+    "gn:name":"Costa Alegre",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692601 (Iturbe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11773701: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11773701"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056292,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Costa Alegre",
     "wof:parent_id":1108692601,
     "wof:placetype":"locality",

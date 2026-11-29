@@ -9,6 +9,19 @@
     "geom:bbox":"-55.72135,-25.33599,-55.72135,-25.33599",
     "geom:latitude":-25.33599,
     "geom:longitude":-55.72135,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0512",
+    "gn:asciiname":"Compania Yacu",
+    "gn:country_code":"PY",
+    "gn:dem":279,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11767549,
+    "gn:latitude":-25.33599,
+    "gn:longitude":-55.72135,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Yac\u00fa",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692645 (J Eulogio Estigarribia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11767549: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11767549"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055982,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Yac\u00fa",
     "wof:parent_id":1108692645,
     "wof:placetype":"locality",

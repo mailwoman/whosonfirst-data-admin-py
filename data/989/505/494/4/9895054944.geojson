@@ -9,6 +9,19 @@
     "geom:bbox":"-56.81967,-25.42243,-56.81967,-25.42243",
     "geom:latitude":-25.42243,
     "geom:longitude":-56.81967,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0317",
+    "gn:asciiname":"Estancia General Colman",
+    "gn:country_code":"PY",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11731549,
+    "gn:latitude":-25.42243,
+    "gn:longitude":-56.81967,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estancia General Colm\u00e1n",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692525 (Santa Elena), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11731549: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11731549"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054944,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia General Colm\u00e1n",
     "wof:parent_id":1108692525,
     "wof:placetype":"locality",

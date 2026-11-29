@@ -9,6 +9,19 @@
     "geom:bbox":"-56.95013,-25.33548,-56.95013,-25.33548",
     "geom:latitude":-25.33548,
     "geom:longitude":-56.95013,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0307",
+    "gn:asciiname":"Compania Punta",
+    "gn:country_code":"PY",
+    "gn:dem":126,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11731527,
+    "gn:latitude":-25.33548,
+    "gn:longitude":-56.95013,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Punta",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692507 (Eusebio Ayala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11731527: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11731527"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054926,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Punta",
     "wof:parent_id":1108692507,
     "wof:placetype":"locality",

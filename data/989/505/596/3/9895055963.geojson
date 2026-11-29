@@ -9,6 +9,19 @@
     "geom:bbox":"-60.73279,-23.39397,-60.73279,-23.39397",
     "geom:latitude":-23.39397,
     "geom:longitude":-60.73279,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"1602",
+    "gn:asciiname":"Yishinachat",
+    "gn:country_code":"PY",
+    "gn:dem":157,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11767447,
+    "gn:latitude":-23.39397,
+    "gn:longitude":-60.73279,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Yishinachat",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171777 (Mariscal Estigarribia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11767447: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11767447"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055963,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Yishinachat",
     "wof:parent_id":421171777,
     "wof:placetype":"locality",

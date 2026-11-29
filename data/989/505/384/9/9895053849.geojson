@@ -9,6 +9,19 @@
     "geom:bbox":"-56.42905,-26.17359,-56.42905,-26.17359",
     "geom:latitude":-26.17359,
     "geom:longitude":-56.42905,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"0606",
+    "gn:asciiname":"Costa Dulce",
+    "gn:country_code":"PY",
+    "gn:dem":147,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3438807,
+    "gn:latitude":-26.17359,
+    "gn:longitude":-56.42905,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Costa Dulce",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692849 (Maciel), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3438807: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3438807"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053849,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Costa Dulce",
     "wof:parent_id":1108692849,
     "wof:placetype":"locality",

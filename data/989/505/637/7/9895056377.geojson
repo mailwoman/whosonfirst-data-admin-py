@@ -9,6 +9,19 @@
     "geom:bbox":"-54.8189,-25.03283,-54.8189,-25.03283",
     "geom:latitude":-25.03283,
     "geom:longitude":-54.8189,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1017",
+    "gn:asciiname":"Mbaracayu",
+    "gn:country_code":"PY",
+    "gn:dem":298,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13448664,
+    "gn:latitude":-25.03283,
+    "gn:longitude":-54.8189,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Mbaracay\u00fa",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692573 (Mbaracayu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13448664: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13448664"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056377,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Mbaracay\u00fa",
     "wof:parent_id":1108692573,
     "wof:placetype":"locality",

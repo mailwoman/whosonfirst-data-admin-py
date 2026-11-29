@@ -9,6 +9,19 @@
     "geom:bbox":"-56.49299,-23.82476,-56.49299,-23.82476",
     "geom:latitude":-23.82476,
     "geom:longitude":-56.49299,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0218",
+    "gn:asciiname":"Compania San Isidro",
+    "gn:country_code":"PY",
+    "gn:dem":165,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11763296,
+    "gn:latitude":-23.82476,
+    "gn:longitude":-56.49299,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda San Isidro",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692493 (Santa Rosa Del Aguaray), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11763296: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11763296"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055705,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda San Isidro",
     "wof:parent_id":1108692493,
     "wof:placetype":"locality",

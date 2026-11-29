@@ -9,6 +9,19 @@
     "geom:bbox":"-55.92754,-26.4239,-55.92754,-26.4239",
     "geom:latitude":-26.4239,
     "geom:longitude":-55.92754,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"0611",
+    "gn:asciiname":"Lima",
+    "gn:country_code":"PY",
+    "gn:dem":125,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11762186,
+    "gn:latitude":-26.4239,
+    "gn:longitude":-55.92754,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Lima",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692859 (3 De Mayo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11762186: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11762186"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055558,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Lima",
     "wof:parent_id":1108692859,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-55.57283,-25.26017,-55.57283,-25.26017",
     "geom:latitude":-25.26017,
     "geom:longitude":-55.57283,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0514",
+    "gn:asciiname":"Buena Vista",
+    "gn:country_code":"PY",
+    "gn:dem":233,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11767614,
+    "gn:latitude":-25.26017,
+    "gn:longitude":-55.57283,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Buena Vista",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692649 (Raul Arsenio Oviedo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11767614: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11767614"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056003,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Buena Vista",
     "wof:parent_id":1108692649,
     "wof:placetype":"locality",

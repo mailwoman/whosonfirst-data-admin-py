@@ -9,6 +9,19 @@
     "geom:bbox":"-57.40114,-25.71972,-57.40114,-25.71972",
     "geom:latitude":-25.71972,
     "geom:longitude":-57.40114,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"0905",
+    "gn:asciiname":"Pacheco",
+    "gn:country_code":"PY",
+    "gn:dem":118,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11719568,
+    "gn:latitude":-25.71972,
+    "gn:longitude":-57.40114,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Pacheco",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421170015 (Carapegua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11719568: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11719568"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054640,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Pacheco",
     "wof:parent_id":421170015,
     "wof:placetype":"locality",

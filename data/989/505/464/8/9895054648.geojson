@@ -9,6 +9,19 @@
     "geom:bbox":"-57.49748,-25.6644,-57.49748,-25.6644",
     "geom:latitude":-25.6644,
     "geom:longitude":-57.49748,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"1111",
+    "gn:asciiname":"Chaco-i",
+    "gn:country_code":"PY",
+    "gn:dem":78,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11719577,
+    "gn:latitude":-25.6644,
+    "gn:longitude":-57.49748,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Chaco-\u00ed",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692597 (Nueva Italia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11719577: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11719577"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054648,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Chaco-\u00ed",
     "wof:parent_id":1108692597,
     "wof:placetype":"locality",

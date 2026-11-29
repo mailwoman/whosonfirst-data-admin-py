@@ -9,6 +9,19 @@
     "geom:bbox":"-54.8645,-23.9084,-54.8645,-23.9084",
     "geom:latitude":-23.9084,
     "geom:longitude":-54.8645,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1402",
+    "gn:asciiname":"Establecimiento Juan de la Cruz Caballero",
+    "gn:country_code":"PY",
+    "gn:dem":360,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11675058,
+    "gn:latitude":-23.9084,
+    "gn:longitude":-54.8645,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Establecimiento Juan de la Cruz Caballero",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692451 (Corpus Christi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11675058: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11675058"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053927,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Establecimiento Juan de la Cruz Caballero",
     "wof:parent_id":1108692451,
     "wof:placetype":"locality",

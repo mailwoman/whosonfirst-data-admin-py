@@ -9,6 +9,19 @@
     "geom:bbox":"-55.00709,-24.063,-55.00709,-24.063",
     "geom:latitude":-24.063,
     "geom:longitude":-55.00709,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1402",
+    "gn:asciiname":"Colonia Agricola Nuevo Mundo S.A.",
+    "gn:country_code":"PY",
+    "gn:dem":409,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11812601,
+    "gn:latitude":-24.063,
+    "gn:longitude":-55.00709,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Colonia Agr\u00edcola Nuevo Mundo S.A.",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692451 (Corpus Christi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11812601: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11812601"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056330,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Colonia Agr\u00edcola Nuevo Mundo S.A.",
     "wof:parent_id":1108692451,
     "wof:placetype":"locality",

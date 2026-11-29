@@ -9,6 +9,19 @@
     "geom:bbox":"-57.32113,-25.56347,-57.32113,-25.56347",
     "geom:latitude":-25.56347,
     "geom:longitude":-57.32113,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"0915",
+    "gn:asciiname":"Nandua",
+    "gn:country_code":"PY",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11719597,
+    "gn:latitude":-25.56347,
+    "gn:longitude":-57.32113,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"\u00d1andu\u00e1",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692731 (Yaguaron), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11719597: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11719597"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054663,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"\u00d1andu\u00e1",
     "wof:parent_id":1108692731,
     "wof:placetype":"locality",

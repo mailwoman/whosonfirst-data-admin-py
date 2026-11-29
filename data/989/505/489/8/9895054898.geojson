@@ -9,6 +9,19 @@
     "geom:bbox":"-57.50641,-25.43764,-57.50641,-25.43764",
     "geom:latitude":-25.43764,
     "geom:longitude":-57.50641,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"1118",
+    "gn:asciiname":"Paso de Oro",
+    "gn:country_code":"PY",
+    "gn:dem":146,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11730906,
+    "gn:latitude":-25.43764,
+    "gn:longitude":-57.50641,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Paso de Oro",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692795 (Ypane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11730906: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11730906"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054898,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Paso de Oro",
     "wof:parent_id":1108692795,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-54.93039,-24.0541,-54.93039,-24.0541",
     "geom:latitude":-24.0541,
     "geom:longitude":-54.93039,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1402",
+    "gn:asciiname":"Hacienda Lapacho",
+    "gn:country_code":"PY",
+    "gn:dem":401,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11674150,
+    "gn:latitude":-24.0541,
+    "gn:longitude":-54.93039,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Hacienda Lapacho",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692451 (Corpus Christi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11674150: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11674150"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053910,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Hacienda Lapacho",
     "wof:parent_id":1108692451,
     "wof:placetype":"locality",

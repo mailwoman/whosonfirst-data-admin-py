@@ -9,6 +9,19 @@
     "geom:bbox":"-55.03859,-25.09249,-55.03859,-25.09249",
     "geom:latitude":-25.09249,
     "geom:longitude":-55.03859,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1006",
+    "gn:asciiname":"Cacique",
+    "gn:country_code":"PY",
+    "gn:dem":267,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3439274,
+    "gn:latitude":-25.09249,
+    "gn:longitude":-55.03859,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Cacique",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692553 (Itakyry), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3439274: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3439274"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053887,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Cacique",
     "wof:parent_id":1108692553,
     "wof:placetype":"locality",

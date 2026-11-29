@@ -9,6 +9,19 @@
     "geom:bbox":"-55.73997,-26.31468,-55.73997,-26.31468",
     "geom:latitude":-26.31468,
     "geom:longitude":-55.73997,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"0608",
+    "gn:asciiname":"Hermosa",
+    "gn:country_code":"PY",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11762211,
+    "gn:latitude":-26.31468,
+    "gn:longitude":-55.73997,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Hermosa",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692853 (Tavai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11762211: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11762211"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055571,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Hermosa",
     "wof:parent_id":1108692853,
     "wof:placetype":"locality",

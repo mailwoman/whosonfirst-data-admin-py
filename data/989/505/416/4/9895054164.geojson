@@ -9,6 +9,19 @@
     "geom:bbox":"-56.42194,-26.52937,-56.42194,-26.52937",
     "geom:latitude":-26.52937,
     "geom:longitude":-56.42194,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"0609",
+    "gn:asciiname":"Estancia Jesus Maria",
+    "gn:country_code":"PY",
+    "gn:dem":87,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11712525,
+    "gn:latitude":-26.52937,
+    "gn:longitude":-56.42194,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estancia Jes\u00fas Mar\u00eda",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692857 (Fulgencio Yegros), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11712525: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11712525"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054164,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia Jes\u00fas Mar\u00eda",
     "wof:parent_id":1108692857,
     "wof:placetype":"locality",

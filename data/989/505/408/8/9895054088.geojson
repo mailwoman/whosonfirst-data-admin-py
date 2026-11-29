@@ -9,6 +9,19 @@
     "geom:bbox":"-55.64922,-24.16117,-55.64922,-24.16117",
     "geom:latitude":-24.16117,
     "geom:longitude":-55.64922,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1404",
+    "gn:asciiname":"Jejui-Mi",
+    "gn:country_code":"PY",
+    "gn:dem":195,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11711723,
+    "gn:latitude":-24.16117,
+    "gn:longitude":-55.64922,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Jeju\u00ed-M\u00ed",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692455 (Villa Ygatim\u00cd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11711723: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11711723"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054088,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Jeju\u00ed-M\u00ed",
     "wof:parent_id":1108692455,
     "wof:placetype":"locality",

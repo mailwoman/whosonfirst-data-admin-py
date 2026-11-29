@@ -9,6 +9,19 @@
     "geom:bbox":"-55.32934,-25.39797,-55.32934,-25.39797",
     "geom:latitude":-25.39797,
     "geom:longitude":-55.32934,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1007",
+    "gn:asciiname":"Compania Tacuaro",
+    "gn:country_code":"PY",
+    "gn:dem":243,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3438840,
+    "gn:latitude":-25.39797,
+    "gn:longitude":-55.32934,
+    "gn:modification_date":"2020-06-10",
+    "gn:name":"Compa\u00f1\u00eda Tacuar\u00f3",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692555 (Juan E. O\u00b4leary), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3438840: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3438840"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053852,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Tacuar\u00f3",
     "wof:parent_id":1108692555,
     "wof:placetype":"locality",

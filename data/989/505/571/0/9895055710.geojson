@@ -9,6 +9,19 @@
     "geom:bbox":"-56.49726,-23.94224,-56.49726,-23.94224",
     "geom:latitude":-23.94224,
     "geom:longitude":-56.49726,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0206",
+    "gn:asciiname":"Ganadera Silvia Carolina",
+    "gn:country_code":"PY",
+    "gn:dem":137,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11763367,
+    "gn:latitude":-23.94224,
+    "gn:longitude":-56.49726,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Ganadera Silvia Carolina",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692773 (Lima), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11763367: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11763367"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055710,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Ganadera Silvia Carolina",
     "wof:parent_id":1108692773,
     "wof:placetype":"locality",

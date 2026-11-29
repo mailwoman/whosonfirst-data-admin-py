@@ -9,6 +9,19 @@
     "geom:bbox":"-56.02976,-24.3944,-56.02976,-24.3944",
     "geom:latitude":-24.3944,
     "geom:longitude":-56.02976,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1403",
+    "gn:asciiname":"Brasil-I",
+    "gn:country_code":"PY",
+    "gn:dem":139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11717082,
+    "gn:latitude":-24.3944,
+    "gn:longitude":-56.02976,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Brasil-I",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692453 (Curuguaty), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11717082: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11717082"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054532,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Brasil-I",
     "wof:parent_id":1108692453,
     "wof:placetype":"locality",

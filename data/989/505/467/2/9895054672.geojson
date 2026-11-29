@@ -9,6 +9,19 @@
     "geom:bbox":"-57.33787,-25.53613,-57.33787,-25.53613",
     "geom:latitude":-25.53613,
     "geom:longitude":-57.33787,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"1105",
+    "gn:asciiname":"Tape Tuja",
+    "gn:country_code":"PY",
+    "gn:dem":152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11719608,
+    "gn:latitude":-25.53613,
+    "gn:longitude":-57.33787,
+    "gn:modification_date":"2020-07-13",
+    "gn:name":"Tape Tuja",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692591 (Ita), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11719608: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11719608"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054672,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Tape Tuja",
     "wof:parent_id":1108692591,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-56.77706,-27.32381,-56.77706,-27.32381",
     "geom:latitude":-27.32381,
     "geom:longitude":-56.77706,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0802",
+    "gn:asciiname":"Compania Ana-Cua",
+    "gn:country_code":"PY",
+    "gn:dem":80,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11712435,
+    "gn:latitude":-27.32381,
+    "gn:longitude":-56.77706,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda A\u00f1a-Cua",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421204309 (Ayolas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11712435: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11712435"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054120,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda A\u00f1a-Cua",
     "wof:parent_id":421204309,
     "wof:placetype":"locality",

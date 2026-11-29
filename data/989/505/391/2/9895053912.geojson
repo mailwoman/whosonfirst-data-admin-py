@@ -9,6 +9,19 @@
     "geom:bbox":"-54.54412,-24.10399,-54.54412,-24.10399",
     "geom:latitude":-24.10399,
     "geom:longitude":-54.54412,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1409",
+    "gn:asciiname":"Estancia Union",
+    "gn:country_code":"PY",
+    "gn:dem":324,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11674286,
+    "gn:latitude":-24.10399,
+    "gn:longitude":-54.54412,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estancia Union",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692467 (La Paloma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11674286: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11674286"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053912,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia Union",
     "wof:parent_id":1108692467,
     "wof:placetype":"locality",

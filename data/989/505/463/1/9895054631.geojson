@@ -9,6 +9,19 @@
     "geom:bbox":"-55.92484,-24.56309,-55.92484,-24.56309",
     "geom:latitude":-24.56309,
     "geom:longitude":-55.92484,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1411",
+    "gn:asciiname":"Establecimento Rio Corriente",
+    "gn:country_code":"PY",
+    "gn:dem":166,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11719086,
+    "gn:latitude":-24.56309,
+    "gn:longitude":-55.92484,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Establecimento R\u00edo Corriente",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692471 (Yasy Kany), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11719086: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11719086"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054631,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Establecimento R\u00edo Corriente",
     "wof:parent_id":1108692471,
     "wof:placetype":"locality",

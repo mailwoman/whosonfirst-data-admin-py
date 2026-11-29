@@ -9,6 +9,19 @@
     "geom:bbox":"-56.78042,-25.58237,-56.78042,-25.58237",
     "geom:latitude":-25.58237,
     "geom:longitude":-56.78042,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0510",
+    "gn:asciiname":"Monte Alto",
+    "gn:country_code":"PY",
+    "gn:dem":189,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11721929,
+    "gn:latitude":-25.58237,
+    "gn:longitude":-56.78042,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Monte Alto",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692641 (San Jose De Los Arroyos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11721929: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11721929"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054751,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Monte Alto",
     "wof:parent_id":1108692641,
     "wof:placetype":"locality",

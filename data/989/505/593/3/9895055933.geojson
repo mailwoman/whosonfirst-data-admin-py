@@ -9,6 +9,19 @@
     "geom:bbox":"-56.35451,-25.19595,-56.35451,-25.19595",
     "geom:latitude":-25.19595,
     "geom:longitude":-56.35451,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0503",
+    "gn:asciiname":"Cerro Saingo",
+    "gn:country_code":"PY",
+    "gn:dem":198,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11767010,
+    "gn:latitude":-25.19595,
+    "gn:longitude":-56.35451,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Cerro Saing\u00f3",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692623 (Carayao), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11767010: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11767010"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055933,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Cerro Saing\u00f3",
     "wof:parent_id":1108692623,
     "wof:placetype":"locality",

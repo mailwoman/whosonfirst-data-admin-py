@@ -9,6 +9,19 @@
     "geom:bbox":"-56.15873,-24.91492,-56.15873,-24.91492",
     "geom:latitude":-24.91492,
     "geom:longitude":-56.15873,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0217",
+    "gn:asciiname":"Compania Rural-Cue",
+    "gn:country_code":"PY",
+    "gn:dem":324,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11739547,
+    "gn:latitude":-24.91492,
+    "gn:longitude":-56.15873,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Rural-Cue",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692491 (Capiibary), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11739547: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11739547"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055209,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Rural-Cue",
     "wof:parent_id":1108692491,
     "wof:placetype":"locality",

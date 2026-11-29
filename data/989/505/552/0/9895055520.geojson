@@ -9,6 +9,19 @@
     "geom:bbox":"-56.19499,-26.72741,-56.19499,-26.72741",
     "geom:latitude":-26.72741,
     "geom:longitude":-56.19499,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0716",
+    "gn:asciiname":"San Solano-Mi",
+    "gn:country_code":"PY",
+    "gn:dem":104,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11762027,
+    "gn:latitude":-26.72741,
+    "gn:longitude":-56.19499,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"San Solano-M\u00ed",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692667 (Leandro Oviedo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11762027: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11762027"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055520,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"San Solano-M\u00ed",
     "wof:parent_id":1108692667,
     "wof:placetype":"locality",

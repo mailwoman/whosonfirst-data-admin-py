@@ -9,6 +9,19 @@
     "geom:bbox":"-57.20005,-27.36417,-57.20005,-27.36417",
     "geom:latitude":-27.36417,
     "geom:longitude":-57.20005,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0810",
+    "gn:asciiname":"Paso Falso",
+    "gn:country_code":"PY",
+    "gn:dem":68,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11712963,
+    "gn:latitude":-27.36417,
+    "gn:longitude":-57.20005,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Paso Falso",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692703 (Yabebyry), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11712963: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11712963"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054263,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Paso Falso",
     "wof:parent_id":1108692703,
     "wof:placetype":"locality",

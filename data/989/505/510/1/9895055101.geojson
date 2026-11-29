@@ -9,6 +9,19 @@
     "geom:bbox":"-56.58526,-24.58435,-56.58526,-24.58435",
     "geom:latitude":-24.58435,
     "geom:longitude":-56.58526,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0208",
+    "gn:asciiname":"Lito Cue",
+    "gn:country_code":"PY",
+    "gn:dem":138,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11732141,
+    "gn:latitude":-24.58435,
+    "gn:longitude":-56.58526,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Lito Cue",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421189517 (San Estanislao), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11732141: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11732141"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055101,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Lito Cue",
     "wof:parent_id":421189517,
     "wof:placetype":"locality",

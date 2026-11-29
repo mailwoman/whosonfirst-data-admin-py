@@ -9,6 +9,19 @@
     "geom:bbox":"-57.35834,-24.01357,-57.35834,-24.01357",
     "geom:latitude":-24.01357,
     "geom:longitude":-57.35834,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1504",
+    "gn:asciiname":"Puesto San Juan",
+    "gn:country_code":"PY",
+    "gn:dem":69,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11764958,
+    "gn:latitude":-24.01357,
+    "gn:longitude":-57.35834,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Puesto San Juan",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171367 (Villa Hayes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11764958: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11764958"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055820,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Puesto San Juan",
     "wof:parent_id":421171367,
     "wof:placetype":"locality",

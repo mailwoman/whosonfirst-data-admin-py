@@ -9,6 +9,19 @@
     "geom:bbox":"-56.77345,-24.40046,-56.77345,-24.40046",
     "geom:latitude":-24.40046,
     "geom:longitude":-56.77345,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0204",
+    "gn:asciiname":"Ycua Nino",
+    "gn:country_code":"PY",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11744952,
+    "gn:latitude":-24.40046,
+    "gn:longitude":-56.77345,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Ycu\u00e1 Ni\u00f1o",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692769 (General Elizardo Aquino), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11744952: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11744952"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055491,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Ycu\u00e1 Ni\u00f1o",
     "wof:parent_id":1108692769,
     "wof:placetype":"locality",

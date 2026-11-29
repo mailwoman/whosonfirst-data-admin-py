@@ -9,6 +9,19 @@
     "geom:bbox":"-55.45807,-23.86521,-55.45807,-23.86521",
     "geom:latitude":-23.86521,
     "geom:longitude":-55.45807,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1406",
+    "gn:asciiname":"Compania Tacuaraty",
+    "gn:country_code":"PY",
+    "gn:dem":406,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11681966,
+    "gn:latitude":-23.86521,
+    "gn:longitude":-55.45807,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Tacuaraty",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692461 (Ype Jhu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11681966: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11681966"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053958,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Tacuaraty",
     "wof:parent_id":1108692461,
     "wof:placetype":"locality",

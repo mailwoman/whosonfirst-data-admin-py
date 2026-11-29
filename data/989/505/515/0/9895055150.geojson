@@ -9,6 +9,19 @@
     "geom:bbox":"-57.21636,-25.00858,-57.21636,-25.00858",
     "geom:latitude":-25.00858,
     "geom:longitude":-57.21636,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0303",
+    "gn:asciiname":"Compania Pirapo-Mi",
+    "gn:country_code":"PY",
+    "gn:dem":119,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11733309,
+    "gn:latitude":-25.00858,
+    "gn:longitude":-57.21636,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Pirapo-Mi",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692501 (Arroyos Y Esteros), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11733309: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11733309"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055150,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Pirapo-Mi",
     "wof:parent_id":1108692501,
     "wof:placetype":"locality",

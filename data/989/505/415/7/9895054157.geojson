@@ -9,6 +9,19 @@
     "geom:bbox":"-56.39611,-26.58029,-56.39611,-26.58029",
     "geom:latitude":-26.58029,
     "geom:longitude":-56.39611,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"0609",
+    "gn:asciiname":"Mbarigui",
+    "gn:country_code":"PY",
+    "gn:dem":84,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11712517,
+    "gn:latitude":-26.58029,
+    "gn:longitude":-56.39611,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Mbarigu\u00ed",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692857 (Fulgencio Yegros), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11712517: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11712517"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054157,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Mbarigu\u00ed",
     "wof:parent_id":1108692857,
     "wof:placetype":"locality",

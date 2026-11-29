@@ -9,6 +9,18 @@
     "geom:bbox":"-57.84111,-22.6458,-57.84111,-22.6458",
     "geom:latitude":-22.6458,
     "geom:longitude":-57.84111,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Puerto Pinasco",
+    "gn:country_code":"PY",
+    "gn:dem":77,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3437352,
+    "gn:latitude":-22.6458,
+    "gn:longitude":-57.84111,
+    "gn:modification_date":"2020-06-10",
+    "gn:name":"Puerto Pinasco",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692741 (Puerto Pinasco), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3437352: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3437352"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895053804,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Puerto Pinasco",
     "wof:parent_id":1108692741,
     "wof:placetype":"locality",

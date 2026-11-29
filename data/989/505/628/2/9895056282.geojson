@@ -9,6 +9,19 @@
     "geom:bbox":"-56.41875,-26.16034,-56.41875,-26.16034",
     "geom:latitude":-26.16034,
     "geom:longitude":-56.41875,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"0606",
+    "gn:asciiname":"Costa San Miguel",
+    "gn:country_code":"PY",
+    "gn:dem":141,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11773620,
+    "gn:latitude":-26.16034,
+    "gn:longitude":-56.41875,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Costa San Miguel",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692849 (Maciel), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11773620: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11773620"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056282,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Costa San Miguel",
     "wof:parent_id":1108692849,
     "wof:placetype":"locality",

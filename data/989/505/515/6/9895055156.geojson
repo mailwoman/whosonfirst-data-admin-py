@@ -9,6 +9,19 @@
     "geom:bbox":"-57.19779,-25.16722,-57.19779,-25.16722",
     "geom:latitude":-25.16722,
     "geom:longitude":-57.19779,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0311",
+    "gn:asciiname":"Compania Lieby",
+    "gn:country_code":"PY",
+    "gn:dem":94,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11733316,
+    "gn:latitude":-25.16722,
+    "gn:longitude":-57.19779,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Lieby",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692517 (Loma Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11733316: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11733316"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055156,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Lieby",
     "wof:parent_id":1108692517,
     "wof:placetype":"locality",

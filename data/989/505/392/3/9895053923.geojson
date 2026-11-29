@@ -9,6 +9,19 @@
     "geom:bbox":"-54.43814,-24.29288,-54.43814,-24.29288",
     "geom:latitude":-24.29288,
     "geom:longitude":-54.43814,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1409",
+    "gn:asciiname":"Colonia Guadalupe",
+    "gn:country_code":"PY",
+    "gn:dem":316,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11675036,
+    "gn:latitude":-24.29288,
+    "gn:longitude":-54.43814,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Colonia Guadalupe",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692467 (La Paloma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11675036: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11675036"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053923,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Colonia Guadalupe",
     "wof:parent_id":1108692467,
     "wof:placetype":"locality",

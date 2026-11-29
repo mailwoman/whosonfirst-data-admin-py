@@ -9,6 +9,19 @@
     "geom:bbox":"-56.89676,-25.94071,-56.89676,-25.94071",
     "geom:latitude":-25.94071,
     "geom:longitude":-56.89676,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"0916",
+    "gn:asciiname":"Villa Real",
+    "gn:country_code":"PY",
+    "gn:dem":341,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11723249,
+    "gn:latitude":-25.94071,
+    "gn:longitude":-56.89676,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Villa Real",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692733 (Yvycui), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11723249: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11723249"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054784,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Villa Real",
     "wof:parent_id":1108692733,
     "wof:placetype":"locality",

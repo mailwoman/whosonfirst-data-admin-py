@@ -9,6 +9,19 @@
     "geom:bbox":"-56.11548,-27.07987,-56.11548,-27.07987",
     "geom:latitude":-27.07987,
     "geom:longitude":-56.11548,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0711",
+    "gn:asciiname":"Compania Caso-i",
+    "gn:country_code":"PY",
+    "gn:dem":129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11684159,
+    "gn:latitude":-27.07987,
+    "gn:longitude":-56.11548,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Caso-\u00ed",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692543 (Fram), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11684159: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11684159"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053974,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Caso-\u00ed",
     "wof:parent_id":1108692543,
     "wof:placetype":"locality",

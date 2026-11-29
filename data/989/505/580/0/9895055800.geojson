@@ -9,6 +9,19 @@
     "geom:bbox":"-57.0997,-24.39276,-57.0997,-24.39276",
     "geom:latitude":-24.39276,
     "geom:longitude":-57.0997,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0213",
+    "gn:asciiname":"Estancia Maria Estela",
+    "gn:country_code":"PY",
+    "gn:dem":71,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11764897,
+    "gn:latitude":-24.39276,
+    "gn:longitude":-57.0997,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estancia Maria Estela",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692831 (Villa Del Rosario), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11764897: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11764897"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055800,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia Maria Estela",
     "wof:parent_id":1108692831,
     "wof:placetype":"locality",

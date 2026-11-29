@@ -9,6 +9,19 @@
     "geom:bbox":"-60.48873,-23.94597,-60.48873,-23.94597",
     "geom:latitude":-23.94597,
     "geom:longitude":-60.48873,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1508",
+    "gn:asciiname":"La Verde",
+    "gn:country_code":"PY",
+    "gn:dem":143,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11767500,
+    "gn:latitude":-23.94597,
+    "gn:longitude":-60.48873,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"La Verde",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692817 (Tte. Esteban Martinez), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11767500: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11767500"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055978,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"La Verde",
     "wof:parent_id":1108692817,
     "wof:placetype":"locality",

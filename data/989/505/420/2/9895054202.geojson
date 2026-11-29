@@ -9,6 +9,19 @@
     "geom:bbox":"-57.01622,-26.76321,-57.01622,-26.76321",
     "geom:latitude":-26.76321,
     "geom:longitude":-57.01622,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0803",
+    "gn:asciiname":"Estancia El Agro",
+    "gn:country_code":"PY",
+    "gn:dem":168,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11712829,
+    "gn:latitude":-26.76321,
+    "gn:longitude":-57.01622,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estancia El Agro",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421170017 (San Ignacio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11712829: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11712829"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054202,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia El Agro",
     "wof:parent_id":421170017,
     "wof:placetype":"locality",
