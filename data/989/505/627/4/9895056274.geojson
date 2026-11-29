@@ -9,6 +9,19 @@
     "geom:bbox":"-56.26234,-26.14057,-56.26234,-26.14057",
     "geom:latitude":-26.14057,
     "geom:longitude":-56.26234,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"0601",
+    "gn:asciiname":"Rosario Tatuy",
+    "gn:country_code":"PY",
+    "gn:dem":116,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11773610,
+    "gn:latitude":-26.14057,
+    "gn:longitude":-56.26234,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Rosario Tatuy",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692839 (Caazapa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11773610: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11773610"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056274,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Rosario Tatuy",
     "wof:parent_id":1108692839,
     "wof:placetype":"locality",

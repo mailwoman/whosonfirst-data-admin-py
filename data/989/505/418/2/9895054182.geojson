@@ -9,6 +9,19 @@
     "geom:bbox":"-56.78878,-26.95857,-56.78878,-26.95857",
     "geom:latitude":-26.95857,
     "geom:longitude":-56.78878,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0805",
+    "gn:asciiname":"Compania Santo Angel",
+    "gn:country_code":"PY",
+    "gn:dem":147,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11712785,
+    "gn:latitude":-26.95857,
+    "gn:longitude":-56.78878,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Santo \u00c1ngel",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692695 (San Patricio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11712785: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11712785"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054182,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Santo \u00c1ngel",
     "wof:parent_id":1108692695,
     "wof:placetype":"locality",

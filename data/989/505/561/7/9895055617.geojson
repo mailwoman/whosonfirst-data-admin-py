@@ -9,6 +9,19 @@
     "geom:bbox":"-56.87122,-24.74529,-56.87122,-24.74529",
     "geom:latitude":-24.74529,
     "geom:longitude":-56.87122,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0212",
+    "gn:asciiname":"Estancia Tacuara",
+    "gn:country_code":"PY",
+    "gn:dem":74,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11762729,
+    "gn:latitude":-24.74529,
+    "gn:longitude":-56.87122,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estancia Tacuara",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692829 (25 De Diciembre), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11762729: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11762729"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055617,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia Tacuara",
     "wof:parent_id":1108692829,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-56.46877,-24.20276,-56.46877,-24.20276",
     "geom:latitude":-24.20276,
     "geom:longitude":-56.46877,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0220",
+    "gn:asciiname":"Colonia Coe Pyta Primero",
+    "gn:country_code":"PY",
+    "gn:dem":203,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11744572,
+    "gn:latitude":-24.20276,
+    "gn:longitude":-56.46877,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Colonia Coe Pyta Primero",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692499 (Liberacion), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11744572: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11744572"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055424,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Colonia Coe Pyta Primero",
     "wof:parent_id":1108692499,
     "wof:placetype":"locality",

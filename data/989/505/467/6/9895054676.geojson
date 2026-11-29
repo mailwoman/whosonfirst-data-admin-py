@@ -9,6 +9,19 @@
     "geom:bbox":"-57.46501,-25.5274,-57.46501,-25.5274",
     "geom:latitude":-25.5274,
     "geom:longitude":-57.46501,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"1116",
+    "gn:asciiname":"Tacuaty",
+    "gn:country_code":"PY",
+    "gn:dem":106,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11719613,
+    "gn:latitude":-25.5274,
+    "gn:longitude":-57.46501,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Tacuaty",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421195021 (Villeta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11719613: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11719613"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054676,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Tacuaty",
     "wof:parent_id":421195021,
     "wof:placetype":"locality",

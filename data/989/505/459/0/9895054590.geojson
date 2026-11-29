@@ -9,6 +9,19 @@
     "geom:bbox":"-55.80971,-24.05868,-55.80971,-24.05868",
     "geom:latitude":-24.05868,
     "geom:longitude":-55.80971,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1404",
+    "gn:asciiname":"Kuape",
+    "gn:country_code":"PY",
+    "gn:dem":172,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11718420,
+    "gn:latitude":-24.05868,
+    "gn:longitude":-55.80971,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Kuap\u00e9",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692455 (Villa Ygatim\u00cd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11718420: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11718420"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054590,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Kuap\u00e9",
     "wof:parent_id":1108692455,
     "wof:placetype":"locality",

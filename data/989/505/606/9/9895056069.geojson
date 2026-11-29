@@ -9,6 +9,19 @@
     "geom:bbox":"-55.30779,-25.38224,-55.30779,-25.38224",
     "geom:latitude":-25.38224,
     "geom:longitude":-55.30779,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1004",
+    "gn:asciiname":"Tres de Mayo",
+    "gn:country_code":"PY",
+    "gn:dem":247,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11769514,
+    "gn:latitude":-25.38224,
+    "gn:longitude":-55.30779,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Tres de Mayo",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692551 (Dr. Juan Leon Mallorquin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11769514: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11769514"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056069,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Tres de Mayo",
     "wof:parent_id":1108692551,
     "wof:placetype":"locality",

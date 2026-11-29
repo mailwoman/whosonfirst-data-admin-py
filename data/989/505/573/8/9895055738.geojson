@@ -9,6 +9,19 @@
     "geom:bbox":"-56.64497,-23.70801,-56.64497,-23.70801",
     "geom:latitude":-23.70801,
     "geom:longitude":-56.64497,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0210",
+    "gn:asciiname":"Compania General Diaz",
+    "gn:country_code":"PY",
+    "gn:dem":171,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11763556,
+    "gn:latitude":-23.70801,
+    "gn:longitude":-56.64497,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda General D\u00edaz",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692825 (Tacuati), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11763556: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11763556"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055738,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda General D\u00edaz",
     "wof:parent_id":1108692825,
     "wof:placetype":"locality",

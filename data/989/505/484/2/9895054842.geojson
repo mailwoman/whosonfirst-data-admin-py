@@ -9,6 +9,19 @@
     "geom:bbox":"-56.17927,-24.61689,-56.17927,-24.61689",
     "geom:latitude":-24.61689,
     "geom:longitude":-56.17927,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0219",
+    "gn:asciiname":"Compania Mbery",
+    "gn:country_code":"PY",
+    "gn:dem":216,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11726123,
+    "gn:latitude":-24.61689,
+    "gn:longitude":-56.17927,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Mbery",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692497 (Yryvu Cua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11726123: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11726123"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054842,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Mbery",
     "wof:parent_id":1108692497,
     "wof:placetype":"locality",

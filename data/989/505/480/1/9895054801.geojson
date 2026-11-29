@@ -9,6 +9,19 @@
     "geom:bbox":"-56.91351,-25.82824,-56.91351,-25.82824",
     "geom:latitude":-25.82824,
     "geom:longitude":-56.91351,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"0904",
+    "gn:asciiname":"Compania Kirito",
+    "gn:country_code":"PY",
+    "gn:dem":169,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11723277,
+    "gn:latitude":-25.82824,
+    "gn:longitude":-56.91351,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Kirit\u00f3",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692709 (General Bernardino Caballero), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11723277: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11723277"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054801,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Kirit\u00f3",
     "wof:parent_id":1108692709,
     "wof:placetype":"locality",

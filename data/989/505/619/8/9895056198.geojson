@@ -9,6 +9,19 @@
     "geom:bbox":"-56.41929,-25.93398,-56.41929,-25.93398",
     "geom:latitude":-25.93398,
     "geom:longitude":-56.41929,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"0414",
+    "gn:asciiname":"San Salvador",
+    "gn:country_code":"PY",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11772496,
+    "gn:latitude":-25.93398,
+    "gn:longitude":-56.41929,
+    "gn:modification_date":"2018-11-26",
+    "gn:name":"San Salvador",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692611 (San Salvador), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11772496: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11772496"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056198,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"San Salvador",
     "wof:parent_id":1108692611,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-56.63411,-24.83262,-56.63411,-24.83262",
     "geom:latitude":-24.83262,
     "geom:longitude":-56.63411,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0211",
+    "gn:asciiname":"Estancia Santa Maria",
+    "gn:country_code":"PY",
+    "gn:dem":112,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11733303,
+    "gn:latitude":-24.83262,
+    "gn:longitude":-56.63411,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estancia Santa Mar\u00eda",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692827 (Union), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11733303: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11733303"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055144,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia Santa Mar\u00eda",
     "wof:parent_id":1108692827,
     "wof:placetype":"locality",

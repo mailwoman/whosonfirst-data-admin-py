@@ -9,6 +9,19 @@
     "geom:bbox":"-56.14643,-24.94395,-56.14643,-24.94395",
     "geom:latitude":-24.94395,
     "geom:longitude":-56.14643,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0505",
+    "gn:asciiname":"Establecimiento Flecha",
+    "gn:country_code":"PY",
+    "gn:dem":311,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11739574,
+    "gn:latitude":-24.94395,
+    "gn:longitude":-56.14643,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Establecimiento Flecha",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692629 (Santa Rosa Del Mbutuy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11739574: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11739574"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055220,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Establecimiento Flecha",
     "wof:parent_id":1108692629,
     "wof:placetype":"locality",

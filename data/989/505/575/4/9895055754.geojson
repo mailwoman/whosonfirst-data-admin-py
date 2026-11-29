@@ -9,6 +9,19 @@
     "geom:bbox":"-56.69152,-23.96363,-56.69152,-23.96363",
     "geom:latitude":-23.96363,
     "geom:longitude":-56.69152,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0206",
+    "gn:asciiname":"Retiro Chaja",
+    "gn:country_code":"PY",
+    "gn:dem":95,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11764152,
+    "gn:latitude":-23.96363,
+    "gn:longitude":-56.69152,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Retiro Chaja",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692773 (Lima), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11764152: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11764152"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055754,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Retiro Chaja",
     "wof:parent_id":1108692773,
     "wof:placetype":"locality",

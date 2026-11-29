@@ -9,6 +9,19 @@
     "geom:bbox":"-57.46717,-24.42197,-57.46717,-24.42197",
     "geom:latitude":-24.42197,
     "geom:longitude":-57.46717,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1504",
+    "gn:asciiname":"Retiro Piriri",
+    "gn:country_code":"PY",
+    "gn:dem":70,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11764921,
+    "gn:latitude":-24.42197,
+    "gn:longitude":-57.46717,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Retiro Pirir\u00ed",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171367 (Villa Hayes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11764921: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11764921"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055815,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Retiro Pirir\u00ed",
     "wof:parent_id":421171367,
     "wof:placetype":"locality",

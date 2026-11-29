@@ -9,6 +9,19 @@
     "geom:bbox":"-57.07333,-27.11128,-57.07333,-27.11128",
     "geom:latitude":-27.11128,
     "geom:longitude":-57.07333,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0803",
+    "gn:asciiname":"Estancia Las Lagunas",
+    "gn:country_code":"PY",
+    "gn:dem":76,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11713023,
+    "gn:latitude":-27.11128,
+    "gn:longitude":-57.07333,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estancia Las Lagunas",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421170017 (San Ignacio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11713023: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11713023"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054270,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia Las Lagunas",
     "wof:parent_id":421170017,
     "wof:placetype":"locality",

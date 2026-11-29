@@ -9,6 +9,19 @@
     "geom:bbox":"-57.14901,-25.65303,-57.14901,-25.65303",
     "geom:latitude":-25.65303,
     "geom:longitude":-57.14901,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"0901",
+    "gn:asciiname":"La Norma",
+    "gn:country_code":"PY",
+    "gn:dem":99,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11719626,
+    "gn:latitude":-25.65303,
+    "gn:longitude":-57.14901,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"La Norma",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421173745 (Paraguari), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11719626: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11719626"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054683,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"La Norma",
     "wof:parent_id":421173745,
     "wof:placetype":"locality",

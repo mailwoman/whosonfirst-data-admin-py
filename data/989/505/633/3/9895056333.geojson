@@ -9,6 +9,18 @@
     "geom:bbox":"-56.33762,-25.05067,-56.33762,-25.05067",
     "geom:latitude":-25.05067,
     "geom:longitude":-56.33762,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Asentamiento San Jose",
+    "gn:country_code":"PY",
+    "gn:dem":168,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12169557,
+    "gn:latitude":-25.05067,
+    "gn:longitude":-56.33762,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Asentamiento San Jos\u00e9",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692661 (Simon Bolivar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12169557: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12169557"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056333,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Asentamiento San Jos\u00e9",
     "wof:parent_id":1108692661,
     "wof:placetype":"locality",

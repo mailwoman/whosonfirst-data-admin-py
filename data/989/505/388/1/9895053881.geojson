@@ -9,6 +9,19 @@
     "geom:bbox":"-55.67813,-26.70592,-55.67813,-26.70592",
     "geom:latitude":-26.70592,
     "geom:longitude":-55.67813,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0725",
+    "gn:asciiname":"Colonia Alto Vera",
+    "gn:country_code":"PY",
+    "gn:dem":268,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3439082,
+    "gn:latitude":-26.70592,
+    "gn:longitude":-55.67813,
+    "gn:modification_date":"2020-06-10",
+    "gn:name":"Colonia Alto Ver\u00e1",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421184635 (Alto Vera), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3439082: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3439082"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053881,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Colonia Alto Ver\u00e1",
     "wof:parent_id":421184635,
     "wof:placetype":"locality",

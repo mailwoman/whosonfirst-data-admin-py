@@ -9,6 +9,19 @@
     "geom:bbox":"-56.74258,-24.13153,-56.74258,-24.13153",
     "geom:latitude":-24.13153,
     "geom:longitude":-56.74258,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0203",
+    "gn:asciiname":"Retiro Eligio-cue",
+    "gn:country_code":"PY",
+    "gn:dem":103,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11762279,
+    "gn:latitude":-24.13153,
+    "gn:longitude":-56.74258,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Retiro Eligio-cue",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692767 (Chore), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11762279: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11762279"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055589,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Retiro Eligio-cue",
     "wof:parent_id":1108692767,
     "wof:placetype":"locality",

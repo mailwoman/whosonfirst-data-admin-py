@@ -9,6 +9,19 @@
     "geom:bbox":"-56.58193,-27.11256,-56.58193,-27.11256",
     "geom:latitude":-27.11256,
     "geom:longitude":-56.58193,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0713",
+    "gn:asciiname":"Compania Jhugua-Guazu",
+    "gn:country_code":"PY",
+    "gn:dem":114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11686273,
+    "gn:latitude":-27.11256,
+    "gn:longitude":-56.58193,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Jhugu\u00e1-Guaz\u00fa",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692743 (General Delgado), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11686273: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11686273"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054044,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Jhugu\u00e1-Guaz\u00fa",
     "wof:parent_id":1108692743,
     "wof:placetype":"locality",

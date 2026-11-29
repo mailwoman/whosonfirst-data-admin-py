@@ -9,6 +9,19 @@
     "geom:bbox":"-56.8269,-27.14176,-56.8269,-27.14176",
     "geom:latitude":-27.14176,
     "geom:longitude":-56.8269,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0808",
+    "gn:asciiname":"Estancia la Aurora",
+    "gn:country_code":"PY",
+    "gn:dem":104,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11712444,
+    "gn:latitude":-27.14176,
+    "gn:longitude":-56.8269,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estancia la Aurora",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692701 (Santiago), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11712444: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11712444"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054127,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia la Aurora",
     "wof:parent_id":1108692701,
     "wof:placetype":"locality",

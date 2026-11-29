@@ -9,6 +9,19 @@
     "geom:bbox":"-56.63957,-24.31491,-56.63957,-24.31491",
     "geom:latitude":-24.31491,
     "geom:longitude":-56.63957,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0204",
+    "gn:asciiname":"Jhugua Mercedes",
+    "gn:country_code":"PY",
+    "gn:dem":156,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11744455,
+    "gn:latitude":-24.31491,
+    "gn:longitude":-56.63957,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Jhugu\u00e1 Mercedes",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692769 (General Elizardo Aquino), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11744455: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11744455"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055415,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Jhugu\u00e1 Mercedes",
     "wof:parent_id":1108692769,
     "wof:placetype":"locality",

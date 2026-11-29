@@ -9,6 +9,18 @@
     "geom:bbox":"-59.58196,-22.81745,-59.58196,-22.81745",
     "geom:latitude":-22.81745,
     "geom:longitude":-59.58196,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Teniente Primero Manuel Irala Fernandez",
+    "gn:country_code":"PY",
+    "gn:dem":117,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3436823,
+    "gn:latitude":-22.81745,
+    "gn:longitude":-59.58196,
+    "gn:modification_date":"2020-07-09",
+    "gn:name":"Teniente Primero Manuel Irala Fern\u00e1ndez",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692815 (Tte 1ro Manuel Irala Fernandez), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3436823: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3436823"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895053784,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Teniente Primero Manuel Irala Fern\u00e1ndez",
     "wof:parent_id":1108692815,
     "wof:placetype":"locality",

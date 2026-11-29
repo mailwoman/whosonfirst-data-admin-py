@@ -9,7 +9,21 @@
     "geom:bbox":"-54.82264,-26.51513,-54.82264,-26.51513",
     "geom:latitude":-26.51513,
     "geom:longitude":-54.82264,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0709",
+    "gn:asciiname":"Barrio Segunda Linea",
+    "gn:country_code":"PY",
+    "gn:dem":211,
+    "gn:elevation":200,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695251,
+    "gn:latitude":-26.51513,
+    "gn:longitude":-54.82264,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Barrio Segunda L\u00ednea",
     "gn:population":200,
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692475 (Carlos Antonio Lopez), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695251: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695251"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +75,7 @@
         }
     ],
     "wof:id":9895054076,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Barrio Segunda L\u00ednea",
     "wof:parent_id":1108692475,
     "wof:placetype":"locality",

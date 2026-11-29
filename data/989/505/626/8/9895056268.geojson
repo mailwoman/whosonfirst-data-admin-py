@@ -9,6 +9,19 @@
     "geom:bbox":"-56.63457,-26.00497,-56.63457,-26.00497",
     "geom:latitude":-26.00497,
     "geom:longitude":-56.63457,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"0402",
+    "gn:asciiname":"Colonia Veinte de Junio",
+    "gn:country_code":"PY",
+    "gn:dem":195,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11773522,
+    "gn:latitude":-26.00497,
+    "gn:longitude":-56.63457,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Colonia Veinte de Junio",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692529 (Borja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11773522: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11773522"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056268,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Colonia Veinte de Junio",
     "wof:parent_id":1108692529,
     "wof:placetype":"locality",

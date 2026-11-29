@@ -9,6 +9,19 @@
     "geom:bbox":"-55.69499,-25.42909,-55.69499,-25.42909",
     "geom:latitude":-25.42909,
     "geom:longitude":-55.69499,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0512",
+    "gn:asciiname":"Schoenfield",
+    "gn:country_code":"PY",
+    "gn:dem":262,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11767559,
+    "gn:latitude":-25.42909,
+    "gn:longitude":-55.69499,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Schoenfield",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692645 (J Eulogio Estigarribia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11767559: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11767559"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055988,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Schoenfield",
     "wof:parent_id":1108692645,
     "wof:placetype":"locality",

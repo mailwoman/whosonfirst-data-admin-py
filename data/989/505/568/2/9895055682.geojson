@@ -9,6 +9,19 @@
     "geom:bbox":"-56.95611,-24.89439,-56.95611,-24.89439",
     "geom:latitude":-24.89439,
     "geom:longitude":-56.95611,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0310",
+    "gn:asciiname":"Puesto Rodeo-cora",
+    "gn:country_code":"PY",
+    "gn:dem":66,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11762977,
+    "gn:latitude":-24.89439,
+    "gn:longitude":-56.95611,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Puesto Rodeo-cor\u00e1",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692515 (Juan De Mena), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11762977: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11762977"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055682,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Puesto Rodeo-cor\u00e1",
     "wof:parent_id":1108692515,
     "wof:placetype":"locality",

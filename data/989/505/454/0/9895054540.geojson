@@ -9,6 +9,19 @@
     "geom:bbox":"-58.04496,-26.20216,-58.04496,-26.20216",
     "geom:latitude":-26.20216,
     "geom:longitude":-58.04496,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"1202",
+    "gn:asciiname":"Establecimiento Ramirez",
+    "gn:country_code":"PY",
+    "gn:dem":62,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11717203,
+    "gn:latitude":-26.20216,
+    "gn:longitude":-58.04496,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Establecimiento Ram\u00edrez",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692811 (Alberdi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11717203: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11717203"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054540,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Establecimiento Ram\u00edrez",
     "wof:parent_id":1108692811,
     "wof:placetype":"locality",

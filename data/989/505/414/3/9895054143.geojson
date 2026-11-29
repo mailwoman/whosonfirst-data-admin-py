@@ -9,6 +9,19 @@
     "geom:bbox":"-56.70299,-26.99019,-56.70299,-26.99019",
     "geom:latitude":-26.99019,
     "geom:longitude":-56.70299,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0808",
+    "gn:asciiname":"Compania San Roque",
+    "gn:country_code":"PY",
+    "gn:dem":132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11712496,
+    "gn:latitude":-26.99019,
+    "gn:longitude":-56.70299,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda San Roque",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692701 (Santiago), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11712496: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11712496"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054143,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda San Roque",
     "wof:parent_id":1108692701,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-57.1076,-24.34495,-57.1076,-24.34495",
     "geom:latitude":-24.34495,
     "geom:longitude":-57.1076,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0213",
+    "gn:asciiname":"Retiro Palma",
+    "gn:country_code":"PY",
+    "gn:dem":71,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11764734,
+    "gn:latitude":-24.34495,
+    "gn:longitude":-57.1076,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Retiro Palma",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692831 (Villa Del Rosario), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11764734: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11764734"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055784,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Retiro Palma",
     "wof:parent_id":1108692831,
     "wof:placetype":"locality",

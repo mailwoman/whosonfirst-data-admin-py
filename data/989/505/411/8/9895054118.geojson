@@ -9,6 +9,19 @@
     "geom:bbox":"-56.92426,-27.38073,-56.92426,-27.38073",
     "geom:latitude":-27.38073,
     "geom:longitude":-56.92426,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0802",
+    "gn:asciiname":"Estancia Avila-Cue",
+    "gn:country_code":"PY",
+    "gn:dem":75,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11712433,
+    "gn:latitude":-27.38073,
+    "gn:longitude":-56.92426,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estancia Avila-Cu\u00e9",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421204309 (Ayolas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11712433: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11712433"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054118,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia Avila-Cu\u00e9",
     "wof:parent_id":421204309,
     "wof:placetype":"locality",

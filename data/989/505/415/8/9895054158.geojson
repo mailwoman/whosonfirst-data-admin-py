@@ -9,6 +9,19 @@
     "geom:bbox":"-56.36108,-26.58241,-56.36108,-26.58241",
     "geom:latitude":-26.58241,
     "geom:longitude":-56.36108,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"0609",
+    "gn:asciiname":"Estacion Colman",
+    "gn:country_code":"PY",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11712518,
+    "gn:latitude":-26.58241,
+    "gn:longitude":-56.36108,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estaci\u00f3n Colm\u00e1n",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692857 (Fulgencio Yegros), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11712518: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11712518"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054158,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estaci\u00f3n Colm\u00e1n",
     "wof:parent_id":1108692857,
     "wof:placetype":"locality",

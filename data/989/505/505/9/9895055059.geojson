@@ -9,6 +9,19 @@
     "geom:bbox":"-56.94431,-25.37293,-56.94431,-25.37293",
     "geom:latitude":-25.37293,
     "geom:longitude":-56.94431,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0307",
+    "gn:asciiname":"Compania Tava-i",
+    "gn:country_code":"PY",
+    "gn:dem":134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11732086,
+    "gn:latitude":-25.37293,
+    "gn:longitude":-56.94431,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Tava-\u00ed",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692507 (Eusebio Ayala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11732086: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11732086"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055059,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Tava-\u00ed",
     "wof:parent_id":1108692507,
     "wof:placetype":"locality",

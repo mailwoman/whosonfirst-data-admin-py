@@ -9,6 +9,19 @@
     "geom:bbox":"-55.84839,-24.78027,-55.84839,-24.78027",
     "geom:latitude":-24.78027,
     "geom:longitude":-55.84839,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0217",
+    "gn:asciiname":"Cabo Cue",
+    "gn:country_code":"PY",
+    "gn:dem":232,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11739542,
+    "gn:latitude":-24.78027,
+    "gn:longitude":-55.84839,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Cabo Cue",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692491 (Capiibary), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11739542: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11739542"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055207,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Cabo Cue",
     "wof:parent_id":1108692491,
     "wof:placetype":"locality",

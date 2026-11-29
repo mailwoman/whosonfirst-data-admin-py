@@ -9,6 +9,19 @@
     "geom:bbox":"-55.86009,-25.11296,-55.86009,-25.11296",
     "geom:latitude":-25.11296,
     "geom:longitude":-55.86009,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0511",
+    "gn:asciiname":"Compania Aguada",
+    "gn:country_code":"PY",
+    "gn:dem":323,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11766586,
+    "gn:latitude":-25.11296,
+    "gn:longitude":-55.86009,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Aguada",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692643 (Yhu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11766586: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11766586"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055869,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Aguada",
     "wof:parent_id":1108692643,
     "wof:placetype":"locality",

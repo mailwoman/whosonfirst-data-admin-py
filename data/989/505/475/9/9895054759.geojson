@@ -9,6 +9,18 @@
     "geom:bbox":"-56.95384,-25.54621,-56.95384,-25.54621",
     "geom:latitude":-25.54621,
     "geom:longitude":-56.95384,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Ita Moroti",
+    "gn:country_code":"PY",
+    "gn:dem":216,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11721965,
+    "gn:latitude":-25.54621,
+    "gn:longitude":-56.95384,
+    "gn:modification_date":"2017-10-06",
+    "gn:name":"It\u00e1 Morot\u00ed",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421201649 (Valenzuela), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11721965: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11721965"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895054759,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"It\u00e1 Morot\u00ed",
     "wof:parent_id":421201649,
     "wof:placetype":"locality",

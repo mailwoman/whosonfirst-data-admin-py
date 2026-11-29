@@ -9,6 +9,19 @@
     "geom:bbox":"-56.00157,-25.717,-56.00157,-25.717",
     "geom:latitude":-25.717,
     "geom:longitude":-56.00157,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"0417",
+    "gn:asciiname":"Paso Yobai",
+    "gn:country_code":"PY",
+    "gn:dem":185,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13448640,
+    "gn:latitude":-25.717,
+    "gn:longitude":-56.00157,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Paso Yobai",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692617 (Paso Yobai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13448640: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13448640"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056375,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Paso Yobai",
     "wof:parent_id":1108692617,
     "wof:placetype":"locality",

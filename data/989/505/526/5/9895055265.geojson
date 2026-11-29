@@ -9,6 +9,19 @@
     "geom:bbox":"-54.79451,-25.14705,-54.79451,-25.14705",
     "geom:latitude":-25.14705,
     "geom:longitude":-54.79451,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1020",
+    "gn:asciiname":"Planchada Numero Cinco",
+    "gn:country_code":"PY",
+    "gn:dem":334,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11742917,
+    "gn:latitude":-25.14705,
+    "gn:longitude":-54.79451,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Planchada N\u00famero Cinco",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692579 (Santa Fe Del Parana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11742917: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11742917"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055265,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Planchada N\u00famero Cinco",
     "wof:parent_id":1108692579,
     "wof:placetype":"locality",

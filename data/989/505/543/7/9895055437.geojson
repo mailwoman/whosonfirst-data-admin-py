@@ -9,6 +9,19 @@
     "geom:bbox":"-56.29313,-24.00528,-56.29313,-24.00528",
     "geom:latitude":-24.00528,
     "geom:longitude":-56.29313,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0214",
+    "gn:asciiname":"Colonia Naranjito",
+    "gn:country_code":"PY",
+    "gn:dem":172,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11744611,
+    "gn:latitude":-24.00528,
+    "gn:longitude":-56.29313,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Colonia Naranjito",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692485 (General Resquin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11744611: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11744611"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055437,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Colonia Naranjito",
     "wof:parent_id":1108692485,
     "wof:placetype":"locality",

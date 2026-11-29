@@ -9,6 +9,19 @@
     "geom:bbox":"-57.4753,-24.78112,-57.4753,-24.78112",
     "geom:latitude":-24.78112,
     "geom:longitude":-57.4753,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1502",
+    "gn:asciiname":"Puesto Planchada Cue",
+    "gn:country_code":"PY",
+    "gn:dem":68,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11765975,
+    "gn:latitude":-24.78112,
+    "gn:longitude":-57.4753,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Puesto Planchada Cu\u00e9",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171779 (Benjamin Aceval), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11765975: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11765975"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055847,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Puesto Planchada Cu\u00e9",
     "wof:parent_id":421171779,
     "wof:placetype":"locality",

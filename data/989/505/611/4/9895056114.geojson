@@ -9,6 +9,19 @@
     "geom:bbox":"-54.59385,-25.3203,-54.59385,-25.3203",
     "geom:latitude":-25.3203,
     "geom:longitude":-54.59385,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1005",
+    "gn:asciiname":"Tatiyupi",
+    "gn:country_code":"PY",
+    "gn:dem":255,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11770174,
+    "gn:latitude":-25.3203,
+    "gn:longitude":-54.59385,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Tatiyup\u00ed",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421193629 (Hernandarias), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11770174: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11770174"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056114,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Tatiyup\u00ed",
     "wof:parent_id":421193629,
     "wof:placetype":"locality",

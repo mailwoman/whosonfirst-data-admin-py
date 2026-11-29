@@ -9,6 +9,19 @@
     "geom:bbox":"-55.98037,-26.70141,-55.98037,-26.70141",
     "geom:latitude":-26.70141,
     "geom:longitude":-55.98037,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0720",
+    "gn:asciiname":"San Agustin",
+    "gn:country_code":"PY",
+    "gn:dem":162,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3437141,
+    "gn:latitude":-26.70141,
+    "gn:longitude":-55.98037,
+    "gn:modification_date":"2020-06-10",
+    "gn:name":"San Agust\u00edn",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692673 (San Pedro Del Parana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3437141: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3437141"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053800,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"San Agust\u00edn",
     "wof:parent_id":1108692673,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-56.51825,-24.81689,-56.51825,-24.81689",
     "geom:latitude":-24.81689,
     "geom:longitude":-56.51825,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0211",
+    "gn:asciiname":"Puesto Benitez Cue",
+    "gn:country_code":"PY",
+    "gn:dem":125,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11733328,
+    "gn:latitude":-24.81689,
+    "gn:longitude":-56.51825,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Puesto Ben\u00edtez Cue",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692827 (Union), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11733328: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11733328"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055161,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Puesto Ben\u00edtez Cue",
     "wof:parent_id":1108692827,
     "wof:placetype":"locality",

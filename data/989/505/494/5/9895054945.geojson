@@ -9,6 +9,19 @@
     "geom:bbox":"-56.78432,-25.40826,-56.78432,-25.40826",
     "geom:latitude":-25.40826,
     "geom:longitude":-56.78432,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0317",
+    "gn:asciiname":"Compania Costa Elena",
+    "gn:country_code":"PY",
+    "gn:dem":124,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11731550,
+    "gn:latitude":-25.40826,
+    "gn:longitude":-56.78432,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Costa Elena",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692525 (Santa Elena), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11731550: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11731550"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054945,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Costa Elena",
     "wof:parent_id":1108692525,
     "wof:placetype":"locality",

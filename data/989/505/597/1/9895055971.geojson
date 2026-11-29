@@ -9,6 +9,19 @@
     "geom:bbox":"-60.66919,-23.89834,-60.66919,-23.89834",
     "geom:latitude":-23.89834,
     "geom:longitude":-60.66919,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1508",
+    "gn:asciiname":"Eusebio Cue",
+    "gn:country_code":"PY",
+    "gn:dem":157,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11767456,
+    "gn:latitude":-23.89834,
+    "gn:longitude":-60.66919,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Eusebio Cu\u00e9",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692817 (Tte. Esteban Martinez), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11767456: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11767456"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055971,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Eusebio Cu\u00e9",
     "wof:parent_id":1108692817,
     "wof:placetype":"locality",

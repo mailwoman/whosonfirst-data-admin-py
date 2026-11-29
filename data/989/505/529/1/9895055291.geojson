@@ -9,6 +9,19 @@
     "geom:bbox":"-55.719,-27.28028,-55.719,-27.28028",
     "geom:latitude":-27.28028,
     "geom:longitude":-55.719,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0705",
+    "gn:asciiname":"Capitan Miranda",
+    "gn:country_code":"PY",
+    "gn:dem":213,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11743178,
+    "gn:latitude":-27.28028,
+    "gn:longitude":-55.719,
+    "gn:modification_date":"2019-03-28",
+    "gn:name":"Capit\u00e1n Miranda",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421180053 (Capitan Miranda), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11743178: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11743178"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055291,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Capit\u00e1n Miranda",
     "wof:parent_id":421180053,
     "wof:placetype":"locality",

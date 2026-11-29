@@ -9,6 +9,19 @@
     "geom:bbox":"-56.89399,-26.80469,-56.89399,-26.80469",
     "geom:latitude":-26.80469,
     "geom:longitude":-56.89399,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0806",
+    "gn:asciiname":"Compania Curuguaty",
+    "gn:country_code":"PY",
+    "gn:dem":165,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3438864,
+    "gn:latitude":-26.80469,
+    "gn:longitude":-56.89399,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Curuguaty",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692697 (Santa Maria), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3438864: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3438864"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053868,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Curuguaty",
     "wof:parent_id":1108692697,
     "wof:placetype":"locality",

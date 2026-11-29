@@ -9,6 +9,19 @@
     "geom:bbox":"-57.06818,-25.28266,-57.06818,-25.28266",
     "geom:latitude":-25.28266,
     "geom:longitude":-57.06818,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0318",
+    "gn:asciiname":"Compania Veintiuno de Julio",
+    "gn:country_code":"PY",
+    "gn:dem":126,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11731636,
+    "gn:latitude":-25.28266,
+    "gn:longitude":-57.06818,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Veintiuno de Julio",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421173299 (Tobati), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11731636: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11731636"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054995,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Veintiuno de Julio",
     "wof:parent_id":421173299,
     "wof:placetype":"locality",

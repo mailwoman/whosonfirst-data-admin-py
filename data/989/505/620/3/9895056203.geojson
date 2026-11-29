@@ -9,6 +9,19 @@
     "geom:bbox":"-56.33926,-25.868,-56.33926,-25.868",
     "geom:latitude":-25.868,
     "geom:longitude":-56.33926,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"0401",
+    "gn:asciiname":"Perulero-Mi",
+    "gn:country_code":"PY",
+    "gn:dem":161,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11772502,
+    "gn:latitude":-25.868,
+    "gn:longitude":-56.33926,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Perulero-M\u00ed",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421173301 (Villarrica), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11772502: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11772502"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056203,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Perulero-M\u00ed",
     "wof:parent_id":421173301,
     "wof:placetype":"locality",

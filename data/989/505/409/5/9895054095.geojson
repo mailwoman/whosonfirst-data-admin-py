@@ -9,6 +9,19 @@
     "geom:bbox":"-55.12886,-24.44091,-55.12886,-24.44091",
     "geom:latitude":-24.44091,
     "geom:longitude":-55.12886,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1412",
+    "gn:asciiname":"Colonia Once de Septiembre",
+    "gn:country_code":"PY",
+    "gn:dem":314,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11711852,
+    "gn:latitude":-24.44091,
+    "gn:longitude":-55.12886,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Colonia Once de Septiembre",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692739 (Yvyrarobana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11711852: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11711852"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054095,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Colonia Once de Septiembre",
     "wof:parent_id":1108692739,
     "wof:placetype":"locality",

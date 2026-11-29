@@ -9,6 +9,19 @@
     "geom:bbox":"-55.70283,-27.05425,-55.70283,-27.05425",
     "geom:latitude":-27.05425,
     "geom:longitude":-55.70283,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0715",
+    "gn:asciiname":"Colonia Hohenau",
+    "gn:country_code":"PY",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11743168,
+    "gn:latitude":-27.05425,
+    "gn:longitude":-55.70283,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Colonia Hohenau",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421204307 (Jesus), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11743168: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11743168"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055286,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Colonia Hohenau",
     "wof:parent_id":421204307,
     "wof:placetype":"locality",

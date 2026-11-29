@@ -9,6 +9,19 @@
     "geom:bbox":"-55.72149,-27.16735,-55.72149,-27.16735",
     "geom:latitude":-27.16735,
     "geom:longitude":-55.72149,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0722",
+    "gn:asciiname":"Ita Mbaraca",
+    "gn:country_code":"PY",
+    "gn:dem":198,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11743011,
+    "gn:latitude":-27.16735,
+    "gn:longitude":-55.72149,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"It\u00e1 Mbarac\u00e1",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171369 (Trinidad), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11743011: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11743011"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055266,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"It\u00e1 Mbarac\u00e1",
     "wof:parent_id":421171369,
     "wof:placetype":"locality",

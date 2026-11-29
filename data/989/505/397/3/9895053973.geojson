@@ -9,6 +9,19 @@
     "geom:bbox":"-56.12526,-27.1846,-56.12526,-27.1846",
     "geom:latitude":-27.1846,
     "geom:longitude":-56.12526,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0707",
+    "gn:asciiname":"Compania Ybaraity",
+    "gn:country_code":"PY",
+    "gn:dem":111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11684158,
+    "gn:latitude":-27.1846,
+    "gn:longitude":-56.12526,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Ybaraity",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421189519 (Carmen Del Parana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11684158: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11684158"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053973,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Ybaraity",
     "wof:parent_id":421189519,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-56.22215,-26.18126,-56.22215,-26.18126",
     "geom:latitude":-26.18126,
     "geom:longitude":-56.22215,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"0601",
+    "gn:asciiname":"Albardon",
+    "gn:country_code":"PY",
+    "gn:dem":129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11774300,
+    "gn:latitude":-26.18126,
+    "gn:longitude":-56.22215,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Albard\u00f3n",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692839 (Caazapa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11774300: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11774300"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056327,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Albard\u00f3n",
     "wof:parent_id":1108692839,
     "wof:placetype":"locality",

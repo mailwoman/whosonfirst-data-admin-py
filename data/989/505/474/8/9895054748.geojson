@@ -9,6 +9,19 @@
     "geom:bbox":"-56.98663,-25.59739,-56.98663,-25.59739",
     "geom:latitude":-25.59739,
     "geom:longitude":-56.98663,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"0913",
+    "gn:asciiname":"Tororo",
+    "gn:country_code":"PY",
+    "gn:dem":283,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11721924,
+    "gn:latitude":-25.59739,
+    "gn:longitude":-56.98663,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Toror\u00f3",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421191497 (Sapucai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11721924: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11721924"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054748,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Toror\u00f3",
     "wof:parent_id":421191497,
     "wof:placetype":"locality",

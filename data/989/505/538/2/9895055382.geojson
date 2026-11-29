@@ -9,6 +9,19 @@
     "geom:bbox":"-55.16455,-26.92872,-55.16455,-26.92872",
     "geom:latitude":-26.92872,
     "geom:longitude":-55.16455,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0704",
+    "gn:asciiname":"Barrio San Lorenzo",
+    "gn:country_code":"PY",
+    "gn:dem":205,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11743929,
+    "gn:latitude":-26.92872,
+    "gn:longitude":-55.16455,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Barrio San Lorenzo",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692867 (Capitan Meza), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11743929: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11743929"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055382,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Barrio San Lorenzo",
     "wof:parent_id":1108692867,
     "wof:placetype":"locality",

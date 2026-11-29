@@ -9,6 +9,19 @@
     "geom:bbox":"-56.43949,-26.15172,-56.43949,-26.15172",
     "geom:latitude":-26.15172,
     "geom:longitude":-56.43949,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"0606",
+    "gn:asciiname":"San Miguel",
+    "gn:country_code":"PY",
+    "gn:dem":133,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3437044,
+    "gn:latitude":-26.15172,
+    "gn:longitude":-56.43949,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"San Miguel",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692849 (Maciel), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3437044: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3437044"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053794,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"San Miguel",
     "wof:parent_id":1108692849,
     "wof:placetype":"locality",

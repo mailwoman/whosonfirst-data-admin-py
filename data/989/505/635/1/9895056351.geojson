@@ -9,6 +9,18 @@
     "geom:bbox":"-56.46574,-25.43935,-56.46574,-25.43935",
     "geom:latitude":-25.43935,
     "geom:longitude":-56.46574,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Calle Gimenez",
+    "gn:country_code":"PY",
+    "gn:dem":182,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12169828,
+    "gn:latitude":-25.43935,
+    "gn:longitude":-56.46574,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Calle Gim\u00e9nez",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421184207 (Coronel Oviedo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12169828: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12169828"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056351,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Calle Gim\u00e9nez",
     "wof:parent_id":421184207,
     "wof:placetype":"locality",

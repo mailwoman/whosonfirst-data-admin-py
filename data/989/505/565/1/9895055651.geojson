@@ -9,6 +9,19 @@
     "geom:bbox":"-56.78438,-24.62066,-56.78438,-24.62066",
     "geom:latitude":-24.62066,
     "geom:longitude":-56.78438,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0205",
+    "gn:asciiname":"Colonia Numero Siete",
+    "gn:country_code":"PY",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11762921,
+    "gn:latitude":-24.62066,
+    "gn:longitude":-56.78438,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Colonia N\u00famero Siete",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692771 (Itacurubi Del Rosario), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11762921: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11762921"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055651,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Colonia N\u00famero Siete",
     "wof:parent_id":1108692771,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-56.91062,-27.37073,-56.91062,-27.37073",
     "geom:latitude":-27.37073,
     "geom:longitude":-56.91062,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0802",
+    "gn:asciiname":"Colonia Coeyu",
+    "gn:country_code":"PY",
+    "gn:dem":86,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11712432,
+    "gn:latitude":-27.37073,
+    "gn:longitude":-56.91062,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Colonia Coey\u00fa",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421204309 (Ayolas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11712432: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11712432"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054117,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Colonia Coey\u00fa",
     "wof:parent_id":421204309,
     "wof:placetype":"locality",

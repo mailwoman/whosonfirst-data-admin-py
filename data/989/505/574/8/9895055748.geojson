@@ -9,6 +9,19 @@
     "geom:bbox":"-56.62746,-23.86565,-56.62746,-23.86565",
     "geom:latitude":-23.86565,
     "geom:longitude":-56.62746,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0207",
+    "gn:asciiname":"Compania Chamorro-Cue",
+    "gn:country_code":"PY",
+    "gn:dem":141,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11763571,
+    "gn:latitude":-23.86565,
+    "gn:longitude":-56.62746,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Chamorro-Cu\u00e9",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692775 (Nueva Germania), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11763571: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11763571"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055748,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Chamorro-Cu\u00e9",
     "wof:parent_id":1108692775,
     "wof:placetype":"locality",

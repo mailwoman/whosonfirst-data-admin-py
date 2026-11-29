@@ -9,6 +9,19 @@
     "geom:bbox":"-56.84587,-27.08683,-56.84587,-27.08683",
     "geom:latitude":-27.08683,
     "geom:longitude":-56.84587,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0808",
+    "gn:asciiname":"Puesto Tranquera",
+    "gn:country_code":"PY",
+    "gn:dem":133,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11712441,
+    "gn:latitude":-27.08683,
+    "gn:longitude":-56.84587,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Puesto Tranquera",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692701 (Santiago), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11712441: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11712441"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054124,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Puesto Tranquera",
     "wof:parent_id":1108692701,
     "wof:placetype":"locality",

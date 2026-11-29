@@ -9,6 +9,19 @@
     "geom:bbox":"-55.43303,-25.42456,-55.43303,-25.42456",
     "geom:latitude":-25.42456,
     "geom:longitude":-55.43303,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0515",
+    "gn:asciiname":"Colonia Jose Domingo Ocampo",
+    "gn:country_code":"PY",
+    "gn:dem":262,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3439009,
+    "gn:latitude":-25.42456,
+    "gn:longitude":-55.43303,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Colonia Jos\u00e9 Domingo Ocampo",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692651 (Jose Domingo Ocampos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3439009: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3439009"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053877,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Colonia Jos\u00e9 Domingo Ocampo",
     "wof:parent_id":1108692651,
     "wof:placetype":"locality",

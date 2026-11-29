@@ -9,6 +9,19 @@
     "geom:bbox":"-56.81051,-25.76397,-56.81051,-25.76397",
     "geom:latitude":-25.76397,
     "geom:longitude":-56.81051,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"0917",
+    "gn:asciiname":"Cerro Guy",
+    "gn:country_code":"PY",
+    "gn:dem":190,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11723462,
+    "gn:latitude":-25.76397,
+    "gn:longitude":-56.81051,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Cerro Guy",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692735 (Yvytimi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11723462: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11723462"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054810,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Cerro Guy",
     "wof:parent_id":1108692735,
     "wof:placetype":"locality",

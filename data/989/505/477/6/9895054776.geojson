@@ -9,6 +9,19 @@
     "geom:bbox":"-56.90629,-25.98633,-56.90629,-25.98633",
     "geom:latitude":-25.98633,
     "geom:longitude":-56.90629,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"0916",
+    "gn:asciiname":"Compania Cordillerita",
+    "gn:country_code":"PY",
+    "gn:dem":343,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11722298,
+    "gn:latitude":-25.98633,
+    "gn:longitude":-56.90629,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Cordillerita",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692733 (Yvycui), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11722298: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11722298"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054776,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Cordillerita",
     "wof:parent_id":1108692733,
     "wof:placetype":"locality",

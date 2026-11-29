@@ -9,6 +9,19 @@
     "geom:bbox":"-58.10567,-26.87247,-58.10567,-26.87247",
     "geom:latitude":-26.87247,
     "geom:longitude":-58.10567,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"1206",
+    "gn:asciiname":"Carandayty",
+    "gn:country_code":"PY",
+    "gn:dem":63,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11714799,
+    "gn:latitude":-26.87247,
+    "gn:longitude":-58.10567,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Carandayt\u00fd",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692805 (Guazu Cua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11714799: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11714799"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054398,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Carandayt\u00fd",
     "wof:parent_id":1108692805,
     "wof:placetype":"locality",

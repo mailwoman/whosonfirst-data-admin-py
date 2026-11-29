@@ -9,6 +9,19 @@
     "geom:bbox":"-54.72588,-25.05076,-54.72588,-25.05076",
     "geom:latitude":-25.05076,
     "geom:longitude":-54.72588,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1017",
+    "gn:asciiname":"Industrial Carlos Seguin",
+    "gn:country_code":"PY",
+    "gn:dem":297,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3437979,
+    "gn:latitude":-25.05076,
+    "gn:longitude":-54.72588,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Industrial Carlos Seguin",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692573 (Mbaracayu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3437979: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3437979"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053835,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Industrial Carlos Seguin",
     "wof:parent_id":1108692573,
     "wof:placetype":"locality",

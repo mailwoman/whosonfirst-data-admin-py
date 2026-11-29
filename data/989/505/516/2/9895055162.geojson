@@ -9,6 +9,19 @@
     "geom:bbox":"-56.56542,-24.80186,-56.56542,-24.80186",
     "geom:latitude":-24.80186,
     "geom:longitude":-56.56542,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0211",
+    "gn:asciiname":"Canada Santa Maria",
+    "gn:country_code":"PY",
+    "gn:dem":121,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11733329,
+    "gn:latitude":-24.80186,
+    "gn:longitude":-56.56542,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Ca\u00f1ada Santa Mar\u00eda",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692827 (Union), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11733329: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11733329"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055162,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Ca\u00f1ada Santa Mar\u00eda",
     "wof:parent_id":1108692827,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-56.33461,-26.07742,-56.33461,-26.07742",
     "geom:latitude":-26.07742,
     "geom:longitude":-56.33461,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"0601",
+    "gn:asciiname":"Rosario Guavira",
+    "gn:country_code":"PY",
+    "gn:dem":149,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11773525,
+    "gn:latitude":-26.07742,
+    "gn:longitude":-56.33461,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Rosario Guavir\u00e1",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692839 (Caazapa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11773525: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11773525"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056271,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Rosario Guavir\u00e1",
     "wof:parent_id":1108692839,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-57.43703,-25.33196,-57.43703,-25.33196",
     "geom:latitude":-25.33196,
     "geom:longitude":-57.43703,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"1102",
+    "gn:asciiname":"Segunda Compania",
+    "gn:country_code":"PY",
+    "gn:dem":108,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11730586,
+    "gn:latitude":-25.33196,
+    "gn:longitude":-57.43703,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Segunda Compa\u00f1\u00eda",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421194567 (Capiata), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11730586: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11730586"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054847,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Segunda Compa\u00f1\u00eda",
     "wof:parent_id":421194567,
     "wof:placetype":"locality",

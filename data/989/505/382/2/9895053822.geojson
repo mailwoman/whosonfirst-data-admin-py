@@ -9,6 +9,19 @@
     "geom:bbox":"-57.32689,-23.27468,-57.32689,-23.27468",
     "geom:latitude":-23.27468,
     "geom:longitude":-57.32689,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"0104",
+    "gn:asciiname":"Loreto",
+    "gn:country_code":"PY",
+    "gn:dem":117,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3437816,
+    "gn:latitude":-23.27468,
+    "gn:longitude":-57.32689,
+    "gn:modification_date":"2020-06-10",
+    "gn:name":"Loreto",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692749 (Loreto), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3437816: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3437816"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053822,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Loreto",
     "wof:parent_id":1108692749,
     "wof:placetype":"locality",

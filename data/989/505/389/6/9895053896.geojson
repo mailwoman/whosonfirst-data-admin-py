@@ -9,6 +9,19 @@
     "geom:bbox":"-57.6369,-25.32982,-57.6369,-25.32982",
     "geom:latitude":-25.32982,
     "geom:longitude":-57.6369,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"0000",
+    "gn:asciiname":"Urbanizacion Prados Verdes",
+    "gn:country_code":"PY",
+    "gn:dem":71,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11673311,
+    "gn:latitude":-25.32982,
+    "gn:longitude":-57.6369,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Urbanizaci\u00f3n Prados Verdes",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421166713 (Asuncion), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11673311: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11673311"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053896,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Urbanizaci\u00f3n Prados Verdes",
     "wof:parent_id":421166713,
     "wof:placetype":"locality",

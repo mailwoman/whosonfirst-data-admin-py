@@ -9,6 +9,19 @@
     "geom:bbox":"-56.30076,-24.40683,-56.30076,-24.40683",
     "geom:latitude":-24.40683,
     "geom:longitude":-56.30076,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0216",
+    "gn:asciiname":"Monte Guavirai",
+    "gn:country_code":"PY",
+    "gn:dem":176,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11722173,
+    "gn:latitude":-24.40683,
+    "gn:longitude":-56.30076,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Monte Guavira\u00ed",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692489 (Guajayvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11722173: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11722173"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054767,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Monte Guavira\u00ed",
     "wof:parent_id":1108692489,
     "wof:placetype":"locality",

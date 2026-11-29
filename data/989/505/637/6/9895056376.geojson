@@ -9,6 +9,19 @@
     "geom:bbox":"-54.99408,-25.66398,-54.99408,-25.66398",
     "geom:latitude":-25.66398,
     "geom:longitude":-54.99408,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1021",
+    "gn:asciiname":"Tavapy",
+    "gn:country_code":"PY",
+    "gn:dem":253,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13448658,
+    "gn:latitude":-25.66398,
+    "gn:longitude":-54.99408,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Tavapy",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692581 (Tavapy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13448658: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13448658"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056376,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Tavapy",
     "wof:parent_id":1108692581,
     "wof:placetype":"locality",

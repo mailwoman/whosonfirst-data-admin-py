@@ -9,6 +9,19 @@
     "geom:bbox":"-54.59311,-25.26403,-54.59311,-25.26403",
     "geom:latitude":-25.26403,
     "geom:longitude":-54.59311,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1020",
+    "gn:asciiname":"Pira-Pyta",
+    "gn:country_code":"PY",
+    "gn:dem":260,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11770179,
+    "gn:latitude":-25.26403,
+    "gn:longitude":-54.59311,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Pir\u00e1-Pyt\u00e1",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692579 (Santa Fe Del Parana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11770179: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11770179"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056116,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Pir\u00e1-Pyt\u00e1",
     "wof:parent_id":1108692579,
     "wof:placetype":"locality",

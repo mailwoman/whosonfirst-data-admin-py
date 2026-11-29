@@ -9,6 +9,19 @@
     "geom:bbox":"-56.46529,-24.13783,-56.46529,-24.13783",
     "geom:latitude":-24.13783,
     "geom:longitude":-56.46529,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0220",
+    "gn:asciiname":"Compania Maria Auxiliadora",
+    "gn:country_code":"PY",
+    "gn:dem":185,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11744548,
+    "gn:latitude":-24.13783,
+    "gn:longitude":-56.46529,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Mar\u00eda Auxiliadora",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692499 (Liberacion), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11744548: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11744548"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055420,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Mar\u00eda Auxiliadora",
     "wof:parent_id":1108692499,
     "wof:placetype":"locality",

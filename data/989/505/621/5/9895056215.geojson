@@ -9,6 +9,19 @@
     "geom:bbox":"-56.48252,-25.76553,-56.48252,-25.76553",
     "geom:latitude":-25.76553,
     "geom:longitude":-56.48252,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"0401",
+    "gn:asciiname":"Tuyuti Guazu",
+    "gn:country_code":"PY",
+    "gn:dem":178,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11772536,
+    "gn:latitude":-25.76553,
+    "gn:longitude":-56.48252,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Tuyut\u00ed Guaz\u00fa",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421173301 (Villarrica), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11772536: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11772536"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056215,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Tuyut\u00ed Guaz\u00fa",
     "wof:parent_id":421173301,
     "wof:placetype":"locality",

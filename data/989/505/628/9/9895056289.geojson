@@ -9,6 +9,19 @@
     "geom:bbox":"-56.43896,-26.13614,-56.43896,-26.13614",
     "geom:latitude":-26.13614,
     "geom:longitude":-56.43896,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"0606",
+    "gn:asciiname":"San Miguel Isla",
+    "gn:country_code":"PY",
+    "gn:dem":126,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11773692,
+    "gn:latitude":-26.13614,
+    "gn:longitude":-56.43896,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"San Miguel Isla",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692849 (Maciel), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11773692: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11773692"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056289,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"San Miguel Isla",
     "wof:parent_id":1108692849,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-56.2217,-26.53283,-56.2217,-26.53283",
     "geom:latitude":-26.53283,
     "geom:longitude":-56.2217,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"0610",
+    "gn:asciiname":"San Miguel",
+    "gn:country_code":"PY",
+    "gn:dem":134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3437046,
+    "gn:latitude":-26.53283,
+    "gn:longitude":-56.2217,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"San Miguel",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421195025 (Yuty), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3437046: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3437046"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053795,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"San Miguel",
     "wof:parent_id":421195025,
     "wof:placetype":"locality",

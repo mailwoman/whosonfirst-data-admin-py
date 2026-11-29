@@ -9,6 +9,19 @@
     "geom:bbox":"-56.88333,-23.4,-56.88333,-23.4",
     "geom:latitude":-23.4,
     "geom:longitude":-56.88333,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"0103",
+    "gn:asciiname":"Horqueta",
+    "gn:country_code":"PY",
+    "gn:dem":155,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3437992,
+    "gn:latitude":-23.4,
+    "gn:longitude":-56.88333,
+    "gn:modification_date":"2018-12-05",
+    "gn:name":"Horqueta",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692745 (Horqueta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3437992: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3437992"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053836,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Horqueta",
     "wof:parent_id":1108692745,
     "wof:placetype":"locality",

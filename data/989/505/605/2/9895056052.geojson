@@ -9,6 +9,19 @@
     "geom:bbox":"-54.7484,-26.39587,-54.7484,-26.39587",
     "geom:latitude":-26.39587,
     "geom:longitude":-54.7484,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0709",
+    "gn:asciiname":"Colonia Carlos Antonio Lopez",
+    "gn:country_code":"PY",
+    "gn:dem":217,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11768353,
+    "gn:latitude":-26.39587,
+    "gn:longitude":-54.7484,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Colonia Carlos Antonio L\u00f3pez",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692475 (Carlos Antonio Lopez), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11768353: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11768353"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056052,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Colonia Carlos Antonio L\u00f3pez",
     "wof:parent_id":1108692475,
     "wof:placetype":"locality",

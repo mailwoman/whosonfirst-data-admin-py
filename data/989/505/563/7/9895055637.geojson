@@ -9,6 +9,19 @@
     "geom:bbox":"-56.76973,-24.56255,-56.76973,-24.56255",
     "geom:latitude":-24.56255,
     "geom:longitude":-56.76973,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0205",
+    "gn:asciiname":"Compania Rio Rugua",
+    "gn:country_code":"PY",
+    "gn:dem":100,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11762884,
+    "gn:latitude":-24.56255,
+    "gn:longitude":-56.76973,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda R\u00edo Rugu\u00e1",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692771 (Itacurubi Del Rosario), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11762884: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11762884"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055637,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda R\u00edo Rugu\u00e1",
     "wof:parent_id":1108692771,
     "wof:placetype":"locality",

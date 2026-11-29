@@ -9,6 +9,19 @@
     "geom:bbox":"-54.7554,-24.02223,-54.7554,-24.02223",
     "geom:latitude":-24.02223,
     "geom:longitude":-54.7554,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1407",
+    "gn:asciiname":"Colonia Alborada",
+    "gn:country_code":"PY",
+    "gn:dem":345,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11674141,
+    "gn:latitude":-24.02223,
+    "gn:longitude":-54.7554,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Colonia Alborada",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692463 (Francisco Caballero Alvarez), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11674141: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11674141"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053907,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Colonia Alborada",
     "wof:parent_id":1108692463,
     "wof:placetype":"locality",

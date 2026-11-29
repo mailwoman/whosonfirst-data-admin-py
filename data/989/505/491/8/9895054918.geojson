@@ -9,6 +9,19 @@
     "geom:bbox":"-56.76256,-25.25682,-56.76256,-25.25682",
     "geom:latitude":-25.25682,
     "geom:longitude":-56.76256,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0312",
+    "gn:asciiname":"Estancia Santa Lucia",
+    "gn:country_code":"PY",
+    "gn:dem":82,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11731518,
+    "gn:latitude":-25.25682,
+    "gn:longitude":-56.76256,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estancia Santa Luc\u00eda",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692519 (Mbocayaty Del Yhaguy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11731518: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11731518"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054918,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia Santa Luc\u00eda",
     "wof:parent_id":1108692519,
     "wof:placetype":"locality",

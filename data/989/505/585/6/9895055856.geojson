@@ -9,6 +9,19 @@
     "geom:bbox":"-57.39421,-24.61658,-57.39421,-24.61658",
     "geom:latitude":-24.61658,
     "geom:longitude":-57.39421,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1504",
+    "gn:asciiname":"Retiro Fleitas",
+    "gn:country_code":"PY",
+    "gn:dem":70,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11765987,
+    "gn:latitude":-24.61658,
+    "gn:longitude":-57.39421,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Retiro Fleitas",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171367 (Villa Hayes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11765987: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11765987"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055856,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Retiro Fleitas",
     "wof:parent_id":421171367,
     "wof:placetype":"locality",

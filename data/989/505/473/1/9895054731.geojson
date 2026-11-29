@@ -9,6 +9,19 @@
     "geom:bbox":"-56.85364,-25.66971,-56.85364,-25.66971",
     "geom:latitude":-25.66971,
     "geom:longitude":-56.85364,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"0904",
+    "gn:asciiname":"Horqueta",
+    "gn:country_code":"PY",
+    "gn:dem":152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11721903,
+    "gn:latitude":-25.66971,
+    "gn:longitude":-56.85364,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Horqueta",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692709 (General Bernardino Caballero), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11721903: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11721903"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054731,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Horqueta",
     "wof:parent_id":1108692709,
     "wof:placetype":"locality",

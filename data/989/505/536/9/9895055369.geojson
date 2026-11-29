@@ -9,6 +9,19 @@
     "geom:bbox":"-55.47153,-26.88573,-55.47153,-26.88573",
     "geom:latitude":-26.88573,
     "geom:longitude":-55.47153,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0729",
+    "gn:asciiname":"Kilometro Trece",
+    "gn:country_code":"PY",
+    "gn:dem":215,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11743850,
+    "gn:latitude":-26.88573,
+    "gn:longitude":-55.47153,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Kil\u00f3metro Trece",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692689 (Pirapo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11743850: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11743850"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055369,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Kil\u00f3metro Trece",
     "wof:parent_id":1108692689,
     "wof:placetype":"locality",

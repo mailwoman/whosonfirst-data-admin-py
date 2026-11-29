@@ -9,6 +9,19 @@
     "geom:bbox":"-55.02478,-25.01112,-55.02478,-25.01112",
     "geom:latitude":-25.01112,
     "geom:longitude":-55.02478,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1018",
+    "gn:asciiname":"Moreira Cue",
+    "gn:country_code":"PY",
+    "gn:dem":266,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11739590,
+    "gn:latitude":-25.01112,
+    "gn:longitude":-55.02478,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Moreira Cu\u00e9",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692575 (San Alberto), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11739590: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11739590"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055234,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Moreira Cu\u00e9",
     "wof:parent_id":1108692575,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-56.80376,-24.58789,-56.80376,-24.58789",
     "geom:latitude":-24.58789,
     "geom:longitude":-56.80376,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0205",
+    "gn:asciiname":"Colonia Numero Dos",
+    "gn:country_code":"PY",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11762892,
+    "gn:latitude":-24.58789,
+    "gn:longitude":-56.80376,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Colonia N\u00famero Dos",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692771 (Itacurubi Del Rosario), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11762892: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11762892"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055644,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Colonia N\u00famero Dos",
     "wof:parent_id":1108692771,
     "wof:placetype":"locality",

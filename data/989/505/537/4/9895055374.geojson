@@ -9,6 +9,19 @@
     "geom:bbox":"-54.51158,-24.9365,-54.51158,-24.9365",
     "geom:latitude":-24.9365,
     "geom:longitude":-54.51158,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1017",
+    "gn:asciiname":"Kilometro Catorce",
+    "gn:country_code":"PY",
+    "gn:dem":257,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11743883,
+    "gn:latitude":-24.9365,
+    "gn:longitude":-54.51158,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Kil\u00f3metro Catorce",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692573 (Mbaracayu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11743883: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11743883"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055374,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Kil\u00f3metro Catorce",
     "wof:parent_id":1108692573,
     "wof:placetype":"locality",

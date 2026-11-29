@@ -9,6 +9,19 @@
     "geom:bbox":"-56.29728,-26.05769,-56.29728,-26.05769",
     "geom:latitude":-26.05769,
     "geom:longitude":-56.29728,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"0601",
+    "gn:asciiname":"Estancia La Milagrosa",
+    "gn:country_code":"PY",
+    "gn:dem":146,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11773605,
+    "gn:latitude":-26.05769,
+    "gn:longitude":-56.29728,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Estancia La Milagrosa",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692839 (Caazapa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11773605: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11773605"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056272,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Estancia La Milagrosa",
     "wof:parent_id":1108692839,
     "wof:placetype":"locality",

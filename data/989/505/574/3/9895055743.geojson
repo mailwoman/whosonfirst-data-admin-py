@@ -9,6 +9,19 @@
     "geom:bbox":"-56.6847,-23.76621,-56.6847,-23.76621",
     "geom:latitude":-23.76621,
     "geom:longitude":-56.6847,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0210",
+    "gn:asciiname":"Compania Costa Po-I",
+    "gn:country_code":"PY",
+    "gn:dem":151,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11763566,
+    "gn:latitude":-23.76621,
+    "gn:longitude":-56.6847,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Costa Po-\u00cd",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692825 (Tacuati), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11763566: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11763566"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055743,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Costa Po-\u00cd",
     "wof:parent_id":1108692825,
     "wof:placetype":"locality",

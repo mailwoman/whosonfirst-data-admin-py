@@ -9,6 +9,19 @@
     "geom:bbox":"-57.6361,-25.33277,-57.6361,-25.33277",
     "geom:latitude":-25.33277,
     "geom:longitude":-57.6361,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"0000",
+    "gn:asciiname":"Villa Soledad",
+    "gn:country_code":"PY",
+    "gn:dem":80,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11673312,
+    "gn:latitude":-25.33277,
+    "gn:longitude":-57.6361,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Villa Soledad",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421166713 (Asuncion), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11673312: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11673312"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895053897,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Villa Soledad",
     "wof:parent_id":421166713,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-57.25305,-25.32836,-57.25305,-25.32836",
     "geom:latitude":-25.32836,
     "geom:longitude":-57.25305,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0316",
+    "gn:asciiname":"Compania Pirayu-i",
+    "gn:country_code":"PY",
+    "gn:dem":131,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11730764,
+    "gn:latitude":-25.32836,
+    "gn:longitude":-57.25305,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda Piray\u00fa-\u00ed",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421193197 (San Bernardino), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11730764: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11730764"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895054890,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda Piray\u00fa-\u00ed",
     "wof:parent_id":421193197,
     "wof:placetype":"locality",

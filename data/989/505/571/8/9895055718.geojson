@@ -9,6 +9,19 @@
     "geom:bbox":"-56.32848,-23.98193,-56.32848,-23.98193",
     "geom:latitude":-23.98193,
     "geom:longitude":-56.32848,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"0214",
+    "gn:asciiname":"Compania San Lorenzo",
+    "gn:country_code":"PY",
+    "gn:dem":178,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11763429,
+    "gn:latitude":-23.98193,
+    "gn:longitude":-56.32848,
+    "gn:modification_date":"2018-04-09",
+    "gn:name":"Compa\u00f1\u00eda San Lorenzo",
+    "gn:timezone":"America/Asuncion",
     "iso:country":"PY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692485 (General Resquin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11763429: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11763429"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895055718,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795933082,
     "wof:name":"Compa\u00f1\u00eda San Lorenzo",
     "wof:parent_id":1108692485,
     "wof:placetype":"locality",
